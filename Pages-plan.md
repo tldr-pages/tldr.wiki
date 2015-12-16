@@ -1,12 +1,12 @@
 ## Many standard Unix utils
 
-- [x] bc
+- [ ] bc
 - [x] test
 - [ ] look
 - [ ] netstat
 - [ ] vi
 - [ ] expr
-- [ ] hostname
+- [x] hostname
 - [ ] domainname
 - [ ] ssh-agent
 - [ ] rpm
@@ -64,7 +64,8 @@
 - [ ] ruby, rvm
 - [ ] rustc, cargo
 - [ ] go
-- [ ] java, javac
+- [x] java
+- [ ] javac
 - [ ] elixir
 - [ ] nvm
 - etc.

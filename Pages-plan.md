@@ -1,6 +1,6 @@
 ## Many standard Unix utils
 
-- [ ] bc
+- [x] bc
 - [x] test
 - [ ] look
 - [ ] netstat
@@ -32,6 +32,7 @@
 - [ ] ifup
 - [ ] ifdown
 - [ ] w
+- [ ] id
 - [ ] users
 - [ ] service
 - [ ] pkill

@@ -1,12 +1,8 @@
 ## Many standard Unix utils
 
-- [x] bc
-- [x] test
 - [ ] look
-- [ ] netstat
 - [ ] vi
 - [ ] expr
-- [x] hostname
 - [ ] domainname
 - [ ] ssh-agent
 - [ ] rpm
@@ -19,7 +15,6 @@
 - [ ] nslookup
 - [ ] whoami
 - [ ] xargs
-- [ ] uname -a
 - [ ] updatedb
 - [ ] free
 - [ ] killall
@@ -57,31 +52,25 @@
 - [ ] rest
 - etc.
 
-## Development utils and package managers
+## Languages, Package managers
 
 - [ ] easy_install
 - [ ] virtualenv
 - [ ] composer
-- [ ] ruby, rvm
+- [ ] ruby, rvm, irb
 - [ ] rustc, cargo
 - [ ] go
-- [x] java
-- [ ] javac
+- [ ] java, javac
 - [ ] elixir
-- [ ] nvm
 - etc.
 
-## Framework console utils
+## Framework console utils, development tools
 
 Some may be really helpful:
 
 - [ ] rails
 - [ ] zf
 - [ ] symfony
-- etc.
-
-## Development tools
-
 - [ ] gulp
 - [ ] grunt
 - [ ] webpack
@@ -96,7 +85,6 @@ Some may be really helpful:
 
 ## DevOps tools
 
-- [ ] docker
 - [ ] vagrant
 - [ ] ansible
 - [ ] puppet
@@ -104,7 +92,6 @@ Some may be really helpful:
 - [ ] consul
 - [ ] serf
 - [ ] aws
-- [ ] nginx
 - [ ] as-describe-auto-scaling-groups
 - [ ] otto
 - etc.

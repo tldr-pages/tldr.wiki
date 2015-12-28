@@ -1,7 +1,6 @@
 ## Many standard Unix utils
 
 - [ ] look
-- [ ] vi
 - [ ] expr
 - [ ] domainname
 - [ ] ssh-agent

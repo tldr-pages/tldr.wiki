@@ -50,7 +50,7 @@ Best practices:
 - Don't explain general UNIX concepts.
 - Have a look at a few existing pages.
 
-Check more detailed [Contributing Guidelines](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING.md/blob/master/CONTRIBUTING.md).
+Check more detailed [Contributing Guidelines](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING.md).
 
 
 ## License

@@ -2,15 +2,15 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 
 ## Web clients
 
-Client                                                                | Installation instruction
+Client                                                                | Installation instructions
 ----------------------------------------------------------------------|----------------------------------------------------------------------------------------------------
-[Web client](https://github.com/ostera/tldr.jsx)                      | try tldr on your browser [here](https://ostera.github.io/tldr.jsx)!
+[:link: ostera / tldr.jsx](https://github.com/ostera/tldr.jsx)          | [See it live](https://ostera.github.io/tldr.jsx)
 
 ## Console clients
 
 [Node.js client](https://github.com/tldr-pages/tldr-node-client) is historically the first one, and it still remains actively supported. 
 
-Client                                                                | Installation instruction
+Client                                                                | Installation instructions
 ----------------------------------------------------------------------|----------------------------------------------------------------------------------------------------
 [Bash client](https://github.com/raylee/tldr)                         | Not available yet
 [C++ client](https://github.com/tldr-pages/tldr-cpp-client)           | ```brew tap tldr-pages/tldr``` <br> ```brew install tldr```
@@ -26,7 +26,7 @@ Client                                                                | Installa
 
 ## Mobile clients
 
-Client                                                                 | Installation instruction
------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------
-[Android client tldr-viewer](https://github.com/gianasista/tldr-viewer)| available on [Google Play](https://play.google.com/store/apps/details?id=de.gianasista.tldr_viewer)
-[Android client tldroid](https://github.com/hidroh/tldroid)            | available on [Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)
+Client                                                         | Platform | Installation instructions
+---------------------------------------------------------------|----------|-----------------------------------------------------------------------------------------
+[:link: gianasista / tldr-viewer](https://github.com/gianasista/tldr-viewer)| Android  | [tldr-viewer on Google Play](https://play.google.com/store/apps/details?id=de.gianasista.tldr_viewer)
+[:link: hidroh / tldroid](https://github.com/hidroh/tldroid)            | Android  | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)

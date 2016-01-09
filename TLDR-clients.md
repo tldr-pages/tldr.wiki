@@ -16,7 +16,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [hterkelsen / tldr ](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr``` |
 | [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | not available yet |
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py``` |
-[ [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr``` |
+| [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr``` |
 | [pranavraja / tldr](https://github.com/pranavraja/tldr)  | Go Lang | ```go get github.com/pranavraja/tldr``` <br> (or [platform binaries](https://github.com/pranavraja/tldr/releases)) |
 | [raylee / tldr](https://github.com/raylee/tldr) | Bash | not available yet |
 | [rilut / rust-tldr ](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr``` |

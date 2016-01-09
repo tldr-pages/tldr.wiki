@@ -28,7 +28,15 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 
 ## Mobile clients
 
-Client                                                         | Platform | Installation instructions
----------------------------------------------------------------|----------|-----------------------------------------------------------------------------------------
-[gianasista / tldr-viewer](https://github.com/gianasista/tldr-viewer)| Android  | [tldr-viewer on Google Play](https://play.google.com/store/apps/details?id=de.gianasista.tldr_viewer)
-[hidroh / tldroid](https://github.com/hidroh/tldroid)            | Android  | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)
+| Client | Platform | Installation instructions |
+|--------|----------|---------------------------|
+| [gianasista / tldr-viewer](https://github.com/gianasista/tldr-viewer)| Android  | [tldr-viewer on Google Play](https://play.google.com/store/apps/details?id=de.gianasista.tldr_viewer) |
+| [hidroh / tldroid](https://github.com/hidroh/tldroid) | Android  | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid) |
+
+## Application integration
+
+| Application | Repo | Installation instructions |
+|-------------|------|---------------------------|
+| [Dash for OSX](https://kapeli.com/dash) | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | open `Preferences` / `Downloads` / `User Contributed` <br> find `tldr pages` in the list |
+| Emacs       | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa) |
+| [Zeal](https://zealdocs.org/) | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | |

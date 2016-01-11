@@ -5,7 +5,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | Client | Installation instructions |
 |--------|---------------------------|
 | [ostera / tldr.jsx](https://github.com/ostera/tldr.jsx) | See it live on [ostera.github.io/tldr.jsx](https://ostera.github.io/tldr.jsx) |
-| [TheAshwanik / tldr-Jquery-client](https://github.com/TheAshwanik/tldr-Jquery-client) |  |
+| [TheAshwanik / tldr-Jquery-client](https://github.com/TheAshwanik/tldr-Jquery-client) | See it live on [blog.ashwani.co.in/tldr-Jquery-client/](http://blog.ashwani.co.in/tldr-Jquery-client/) |
 
 ## Console clients
 

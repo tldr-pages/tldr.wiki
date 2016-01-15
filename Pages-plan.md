@@ -5,19 +5,19 @@
 - [ ] domainname
 - [ ] ssh-agent
 - [ ] rpm
-- [ ] ssh-copy-id
+- [x] ssh-copy-id
 - [ ] apt-cache
-- [ ] who
+- [x] who
 - [ ] cron
 - [ ] chgrp
 - [ ] crontab
 - [ ] nslookup
-- [ ] whoami
+- [x] whoami
 - [ ] xargs
 - [ ] updatedb
 - [ ] free
 - [ ] killall
-- [ ] su
+- [x] su
 - [ ] halt
 - [ ] whereis
 - [ ] logout
@@ -25,7 +25,7 @@
 - [ ] cmp
 - [ ] ifup
 - [ ] ifdown
-- [ ] w
+- [x] w
 - [ ] id
 - [ ] users
 - [ ] service
@@ -36,10 +36,10 @@
 - [ ] fdisk
 - [ ] htpasswd
 - [ ] ssh-add
-- [ ] for
+- [x] for
 - [ ] snmpwalk
 - [ ] update-rc.d
-- [ ] env
+- [x] env
 - etc.
 
 ## Some advanced CLI tools
@@ -56,10 +56,14 @@
 - [ ] easy_install
 - [ ] virtualenv
 - [ ] composer
-- [ ] ruby, rvm, irb
-- [ ] rustc, cargo
+- [ ] ruby
+- [ ] rvm
+- [ ] irb
+- [ ] rustc
+- [ ] cargo
 - [ ] go
-- [ ] java, javac
+- [x] java
+- [x] javac
 - [ ] elixir
 - etc.
 
@@ -84,7 +88,8 @@ Some may be really helpful:
 
 ## DevOps tools
 
-- [ ] vagrant
+- [x] vagrant
+- [x] docker
 - [ ] ansible
 - [ ] puppet
 - [ ] chef

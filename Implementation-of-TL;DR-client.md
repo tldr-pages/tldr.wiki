@@ -2,11 +2,11 @@ TL:DR pages are distributed under MIT license, so you are free to implement clie
 
 ## Architecture
 
-The pages are stored in [pages](https://github.com/tldr-pages/tldr/tree/master/pages) folder.
+- The pages are stored in [pages](https://github.com/tldr-pages/tldr/tree/master/pages) folder.
+- Each subfolder contains commands available on the given platform.
+- Commands common for all platforms are listed in [common](https://github.com/tldr-pages/tldr/tree/master/pages/common) folder.
 
-Each subfolder contains commands available on the given platform.
-
-Commands common for all platforms are listed in [common](https://github.com/tldr-pages/tldr/tree/master/pages/common) folder.
+Client should not load pages directly from Github API, which has [rate limits](https://developer.github.com/v3/#rate-limiting). Instead you should load page archive or page index from a static site [tldr-pages.github.io](http://tldr-pages.github.io/).
 
 ## Recommendations
 

@@ -1,4 +1,4 @@
-TL:DR pages are distributed under MIT license, so you are free to implement client for any platform which supports this. There is already a long [[list of clients|TLDR-clients]].
+TL:DR pages are distributed under [MIT license](https://github.com/tldr-pages/tldr/blob/master/LICENSE.md), so you are free to implement client for any platform which supports this. There is already a long [[list of clients|TLDR-clients]].
 
 ## Architecture
 

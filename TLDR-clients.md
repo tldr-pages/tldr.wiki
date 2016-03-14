@@ -14,6 +14,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|--------------|
 | [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go Lang | ```go get github.com/anoopengineer/tldr``` <br> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases)) |
+| [dbrgn / tldr-rs](https://github.com/dbrgn/tldr-rs) | Rust |  |
 | [hterkelsen / tldr ](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr``` |
 | [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | not available yet |
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py``` |

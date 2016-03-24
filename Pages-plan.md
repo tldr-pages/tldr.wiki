@@ -1,19 +1,19 @@
 ## Many standard Unix utils
 
-- [ ] look
+- [x] look
 - [ ] expr
 - [ ] domainname
 - [ ] ssh-agent
-- [ ] rpm
+- [x] rpm
 - [x] ssh-copy-id
-- [ ] apt-cache
+- [x] apt-cache
 - [x] who
 - [ ] cron
 - [ ] chgrp
-- [ ] crontab
+- [x] crontab
 - [ ] nslookup
 - [x] whoami
-- [ ] xargs
+- [x] xargs
 - [ ] updatedb
 - [ ] free
 - [ ] killall
@@ -22,7 +22,7 @@
 - [ ] whereis
 - [ ] logout
 - [ ] reboot
-- [ ] cmp
+- [x] cmp
 - [ ] ifup
 - [ ] ifdown
 - [x] w
@@ -80,7 +80,7 @@ Some may be really helpful:
 - [ ] babel
 - [ ] doctrine
 - [ ] rake
-- [ ] make
+- [x] make
 - [ ] ant
 - [ ] mvn
 - [ ] bundle

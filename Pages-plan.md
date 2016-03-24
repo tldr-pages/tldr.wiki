@@ -105,3 +105,5 @@ Some may be really helpful:
 * http://www.dummies.com/how-to/content/common-linux-commands.html
 * http://searchenterpriselinux.techtarget.com/tutorial/77-useful-Linux-commands-and-utilities
 * https://www-uxsup.csx.cam.ac.uk/pub/doc/suse/suse9.0/userguide-9.0/ch24s04.html
+* http://pubs.opengroup.org/onlinepubs/007908799/xcuix.html
+* https://en.wikipedia.org/wiki/List_of_Unix_commands

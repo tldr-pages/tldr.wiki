@@ -1,7 +1,7 @@
 ## Many standard Unix utils
 
 - [x] look
-- [ ] expr
+- [x] expr
 - [ ] domainname
 - [ ] ssh-agent
 - [x] rpm
@@ -9,30 +9,30 @@
 - [x] apt-cache
 - [x] who
 - [ ] cron
-- [ ] chgrp
+- [x] chgrp
 - [x] crontab
 - [ ] nslookup
 - [x] whoami
 - [x] xargs
 - [ ] updatedb
-- [ ] free
+- [x] free
 - [ ] killall
 - [x] su
-- [ ] halt
+- [x] halt
 - [ ] whereis
 - [ ] logout
-- [ ] reboot
+- [x] reboot
 - [x] cmp
 - [ ] ifup
 - [ ] ifdown
 - [x] w
-- [ ] id
+- [x] id
 - [ ] users
 - [ ] service
-- [ ] pkill
+- [x] pkill
 - [ ] pmap
-- [ ] sftp
-- [ ] md5sum
+- [x] sftp
+- [x] md5sum
 - [ ] fdisk
 - [ ] htpasswd
 - [ ] ssh-add

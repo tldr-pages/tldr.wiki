@@ -23,8 +23,8 @@
 - [ ] logout
 - [x] reboot
 - [x] cmp
-- [ ] ifup
-- [ ] ifdown
+- [x] ifup
+- [x] ifdown
 - [x] w
 - [x] id
 - [ ] users

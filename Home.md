@@ -10,7 +10,7 @@ Run in [live demo](https://ostera.github.io/tldr.js) or your terminal.
 tldr tar
 ~~~
 
-![tldr tar command output](http://tldr-pages.github.io/images/screenshot.png?s=200)
+![tldr tar command output](http://raw.github.com/tldr-pages/tldr/master/screenshot.png)
 
 ## Installation
 

@@ -38,6 +38,11 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [freesuraj / TLDR](https://github.com/freesuraj/TLDR) | iOS  | [TLDR Man Page in App Store](https://appsto.re/sg/IQ0-_.i) |
 | [mflint / ios-tldr-viewer](https://github.com/mflint/ios-tldr-viewer) | iOS  | [tldr-pages in App Store](https://itunes.apple.com/us/app/tldr-pages/id1071725095?ls=1&mt=8) |
 
+## Desktop clients
+| Client | Platform | Installation instructions |
+|--------|----------|---------------------------|
+| [terenceng2010/tldr-electron](https://github.com/terenceng2010/tldr-electron)| Linux,Mac,Windows| electron-packaged binaries at https://github.com/terenceng2010/tldr-electron  |
+
 ## Application integration
 
 | Application | Repo | Installation instructions |

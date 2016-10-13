@@ -24,7 +24,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [rilut / rust-tldr ](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr``` |
 | [shoichikaji / perl-tldr](https://github.com/shoichikaji/perl-tldr) | Perl | ``` cpanm -nq App::tldr ``` |
 | [tldr-pages / tldr_elixir_client] (https://github.com/tldr-pages/tldr_elixir_client) | Elixir | binaries not yet available |
-| [tldr-pages / tldr-cpp-client](https://github.com/tldr-pages/tldr-cpp-client) | C++ | ```brew tap tldr-pages/tldr``` <br> ```brew install tldr``` |
+| [tldr-pages / tldr-cpp-client](https://github.com/tldr-pages/tldr-cpp-client) | C++ | ```brew install tldr``` |
 | [tldr-pages / tldr-node-client](https://github.com/tldr-pages/tldr-node-client) | Node.js | ```npm install -g tldr``` |
 | [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr``` |
 | [YellowApple / tldrb ](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb``` |

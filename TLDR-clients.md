@@ -22,6 +22,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr``` |
 | [pranavraja / tldr](https://github.com/pranavraja/tldr)  | Go Lang | ```go get github.com/pranavraja/tldr``` <br> (or [platform binaries](https://github.com/pranavraja/tldr/releases)) |
 | [raylee / tldr](https://github.com/raylee/tldr) | Bash | not available yet |
+| [pepa65 / bash-tldr-client](https://github.com/pepa65/bash-tldr-client) | Bash | ```bpkg-install pepa65/tldr``` |
 | [rilut / rust-tldr ](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr``` |
 | [shoichikaji / perl-tldr](https://github.com/shoichikaji/perl-tldr) | Perl | ``` cpanm -nq App::tldr ``` |
 | [tldr-pages / tldr_elixir_client] (https://github.com/tldr-pages/tldr_elixir_client) | Elixir | binaries not yet available |

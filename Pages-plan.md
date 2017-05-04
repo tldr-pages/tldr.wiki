@@ -11,7 +11,7 @@
 - [ ] cron
 - [x] chgrp
 - [x] crontab
-- [ ] nslookup
+- [x] nslookup
 - [x] whoami
 - [x] xargs
 - [ ] updatedb

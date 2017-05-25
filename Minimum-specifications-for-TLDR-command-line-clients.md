@@ -6,9 +6,9 @@ _TL;DR pages are distributed under [MIT license](https://github.com/tldr-pages/t
 - Within that folder there should be a subfolder for each supported platform.
 - Commands common for all platforms are listed in [common](https://github.com/tldr-pages/tldr/tree/master/pages/common) folder.
 
-Client should not load pages directly from the Github API, which has [rate limits](https://developer.github.com/v3/#rate-limiting). Instead they should load the page archive and/or page index from the static site [tldr-pages.github.io](http://tldr-pages.github.io/):
-- Pages archive is available at [tldr-pages.github.io/assets/tldr.zip](tldr-pages.github.io/assets/tldr.zip)
-- Pages index is available at [tldr-pages.github.io/assets/index.json](tldr-pages.github.io/assets/index.json)
+Client should not load pages directly from the Github API, which has [rate limits](https://developer.github.com/v3/#rate-limiting). Instead they should load the page archive and/or page index from the static site https://tldr.sh:
+- Pages archive is available at [tldr.sh/assets/tldr.zip](https://tldr.sh/assets/tldr.zip)
+- Pages index is available at [tldr.sh/assets/index.json](https://tldr.sh/assets/index.json)
 
 ## Recommendations
 

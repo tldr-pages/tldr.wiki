@@ -18,6 +18,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer``` |
 | [hterkelsen / tldr ](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr``` |
 | [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | not available yet |
+| [k3mist / tldr](https://github.com/k3mist/tldr)  | Go Lang | ```go get github.com/k3mist/tldr``` <br> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist)) |
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py``` |
 | [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr``` |
 | [pranavraja / tldr](https://github.com/pranavraja/tldr)  | Go Lang | ```go get github.com/pranavraja/tldr``` <br> (or [platform binaries](https://github.com/pranavraja/tldr/releases)) |

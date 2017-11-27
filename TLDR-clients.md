@@ -55,6 +55,6 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 
 ## Bots
 
-| Platform | Language | Repo |
-|----------|----------|------|
-| Slack    | Rust     | [tldr-slack-bot](https://github.com/ex0dus-0x/tldr-slack-bot) |
+| Platform | Language | Repo | Installation instructions | 
+|----------|----------|------|---------------------------|
+| Slack    | Rust     | [tldr-slack-bot](https://github.com/ex0dus-0x/tldr-slack-bot) | Add a [bot user](https://api.slack.com/bot-users) to workspace, obtain API key, compile repository with `cargo` and execute. |

@@ -30,6 +30,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [tldr-pages / tldr-node-client](https://github.com/tldr-pages/tldr-node-client) | Node.js | ```npm install -g tldr``` |
 | [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr``` |
 | [YellowApple / tldrb ](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb``` |
+| [accatyyc / tldr-man ](https://github.com/accatyyc/tldr-man) | man | not available yet |
 
 ## Mobile clients
 

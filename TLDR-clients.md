@@ -52,3 +52,9 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [Dash for OSX](https://kapeli.com/dash) | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | open `Preferences` / `Downloads` / `User Contributed` <br> find `tldr pages` in the list |
 | Emacs       | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa) |
 | [Zeal](https://zealdocs.org/) | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | |
+
+## Bots
+
+| Platform | Language | Repo |
+|----------|----------|------|
+| Slack    | Rust     | [tldr-slack-bot](https://github.com/ex0dus-0x/tldr-slack-bot) |

@@ -60,3 +60,4 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | Platform | Language | Repo | Installation instructions | 
 |----------|----------|------|---------------------------|
 | Slack    | Rust     | [tldr-slack-bot](https://github.com/ex0dus-0x/tldr-slack-bot) | Add a [bot user](https://api.slack.com/bot-users) to workspace, obtain API key, compile repository with `cargo` and execute. |
+| Telegram    | JavaScript     | [tldr-telegram](https://github.com/fuerbringer/tldr-telegram) | Add the [bot on Telegram](https://t.me/tldr_pages_bot) or [follow the installation instructions](https://github.com/fuerbringer/tldr-telegram#installing--getting-started). |

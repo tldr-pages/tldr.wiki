@@ -4,7 +4,7 @@
 
 ## Usage
 
-Run in [live demo](https://ostera.github.io/tldr.js) or your terminal.
+Run in [live demo](https://tldr.ostera.io) or your terminal.
 
 ~~~shell
 tldr tar

@@ -7,7 +7,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [ostera / tldr.jsx](https://github.com/ostera/tldr.jsx) | See it live on [tldr.ostera.io](https://tldr.ostera.io/) |
 | [TheAshwanik / tldr-Jquery-client](https://github.com/TheAshwanik/tldr-Jquery-client) | See it live on [blog.ashwani.co.in/tldr-Jquery-client/](http://blog.ashwani.co.in/tldr-Jquery-client/) |
 | [DuckDuckGo](https://github.com/duckduckgo/zeroclickinfo-fathead/tree/master/lib/fathead/tldr_pages) | Search for a page, e.g. [tldr tar](https://duckduckgo.com/?q=tldr+tar&atb=v33-7__&ia=about&iax=1) |
-| [Chrome Extension](https://github.com/hill/tldr-chrome) | Install on the [Chrome Web Store](https://chrome.google.com/webstore/detail/tldr-chrome/nnmlddkpgoecicoallmimonoboialpap) |
+| [hill / tldr-chrome](https://github.com/hill/tldr-chrome) | Install on the [Chrome Web Store](https://chrome.google.com/webstore/detail/tldr-chrome/nnmlddkpgoecicoallmimonoboialpap) |
 
 ## Console clients
 

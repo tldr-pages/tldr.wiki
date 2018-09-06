@@ -48,6 +48,12 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 |--------|----------|---------------------------|
 | [terenceng2010/tldr-electron](https://github.com/terenceng2010/tldr-electron)| Linux,Mac,Windows| electron-packaged binaries at https://github.com/terenceng2010/tldr-electron  |
 
+## Docker clients
+
+| Client | Platform | Installation instructions |
+|--------|----------|---------------------------|
+| [tldr-docker](https://github.com/nutellinoit/tldr-docker) | [Docker](https://hub.docker.com/r/nutellinoit/tldr) | `alias tldr='docker run --rm -it -v ~/.tldr/:/root/.tldr/ nutellinoit/tldr'` |
+
 ## Application integration
 
 | Application | Repo | Installation instructions |

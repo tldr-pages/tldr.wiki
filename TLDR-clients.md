@@ -34,7 +34,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [YellowApple / tldrb ](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb``` |
 | [accatyyc / tldr-man ](https://github.com/accatyyc/tldr-man) | man | not available yet |
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr``` |
-| [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | not available yet |
+| [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | installation via script |
 
 ## Mobile clients
 

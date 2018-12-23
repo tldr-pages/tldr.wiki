@@ -35,6 +35,7 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [accatyyc / tldr-man ](https://github.com/accatyyc/tldr-man) | man | not available yet |
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr``` |
 | [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | installation via script |
+| [isacikgoz / tldr](https://github.com/isacikgoz/tldr)  | Go Lang<br> (interactive) | ```go get -u github.com/isacikgoz/tldr``` <br> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/isacikgoz/tldr/releases)) |
 
 ## Mobile clients
 

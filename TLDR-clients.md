@@ -1,17 +1,21 @@
-TLDR pages database is available on MIT License. Therefore it allows all sorts of clients to work with it.
+The content of TLDR pages is openly available under the permissive MIT License. It can be accessed directly by downloading the [contents of this repository](https://github.com/tldr-pages/tldr/tree/master/pages) (there's a regularly updated archive available [here](https://github.com/tldr-pages/tldr-pages.github.io/blob/master/assets/tldr.zip)), or visiting the command pages individually on github.com — for example, here's [the page for the `tar` command](https://github.com/tldr-pages/tldr/blob/master/pages/common/tar.md).
+
+For a more convenient access, though, several dedicated **client applications** have been developed for different platforms:
 
 ## Web clients
 
-| Client | Installation instructions |
-|--------|---------------------------|
-| [ostera / tldr.jsx](https://github.com/ostera/tldr.jsx) | See it live on [tldr.ostera.io](https://tldr.ostera.io/) |
-| [TheAshwanik / tldr-Jquery-client](https://github.com/TheAshwanik/tldr-Jquery-client) | See it live on [blog.ashwani.co.in/tldr-Jquery-client/](http://blog.ashwani.co.in/tldr-Jquery-client/) |
-| [DuckDuckGo](https://github.com/duckduckgo/zeroclickinfo-fathead/tree/master/lib/fathead/tldr_pages) | Search for a page, e.g. [tldr tar](https://duckduckgo.com/?q=tldr+tar&atb=v33-7__&ia=about&iax=1) |
-| [hill / tldr-chrome](https://github.com/hill/tldr-chrome) | Install on the [Chrome Web Store](https://chrome.google.com/webstore/detail/tldr-chrome/nnmlddkpgoecicoallmimonoboialpap) |
+| Author | Source code | Where to find it
+| ------ | ----------- | ----------------
+| [@ostera](https://github.com/ostera) | [**tldr.jsx**](https://github.com/ostera/tldr.jsx) | Available online at [tldr.ostera.io](https://tldr.ostera.io/)
+| [@TheAshwanik](https://github.com/TheAshwanik) | [**tldr-Jquery-client**](https://github.com/TheAshwanik/tldr-Jquery-client) | Available online at [blog.ashwani.co.in/tldr-Jquery-client](http://blog.ashwani.co.in/tldr-Jquery-client/)
+| [@hill](https://github.com/hill) | [**tldr-chrome**](https://github.com/hill/tldr-chrome) | Browser extension for Google Chrome, available at the [Chrome Web Store](https://chrome.google.com/webstore/detail/tldr-chrome/nnmlddkpgoecicoallmimonoboialpap)
+| [@duckduckgo](https://github.com/duckduckgo) | [**tldr_pages**](https://github.com/duckduckgo/zeroclickinfo-fathead/tree/master/lib/fathead/tldr_pages) | Sidebar shown on searches such as ["tldr tar"](https://duckduckgo.com/?q=tldr+tar) on the DuckDuckGo search engine
+| DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
+
 
 ## Console clients
 
-[Node.js client](https://github.com/tldr-pages/tldr-node-client) is historically the first one, and it still remains actively supported. 
+**Note:** The [Node.js client](https://github.com/tldr-pages/tldr-node-client) was the first client developed for the tldr-pages project, and remains actively supported by the tldr-pages project maintainers.
 
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|--------------|
@@ -35,7 +39,6 @@ TLDR pages database is available on MIT License. Therefore it allows all sorts o
 | [accatyyc / tldr-man ](https://github.com/accatyyc/tldr-man) | man | not available yet |
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr``` |
 | [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | installation via script |
-| [isacikgoz / tldr](https://github.com/isacikgoz/tldr)  | Go Lang<br> (interactive) | ```go get -u github.com/isacikgoz/tldr``` <br> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/isacikgoz/tldr/releases)) |
 
 ## Mobile clients
 

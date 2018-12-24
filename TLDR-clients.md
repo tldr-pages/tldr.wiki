@@ -15,7 +15,13 @@ For a more convenient access, though, several dedicated **client applications** 
 
 ## Console clients
 
-**Note:** The [Node.js client](https://github.com/tldr-pages/tldr-node-client) was the client that was originally bundled with the tldr-pages project. It has since been moved to a separate repository, but remains actively supported by the maintainers of the tldr-pages project.
+### The original client
+
+The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the client that was originally bundled with the tldr-pages project. It has since been moved to a separate repository, but remains actively supported by the maintainers of the tldr-pages project. It is [available on NPM](https://www.npmjs.com/package/tldr) and can be installed by running `npm install -g tldr`.
+
+The Node.js client has also been packaged as a [Docker container](https://hub.docker.com/r/nutellinoit/tldr) (`alias tldr='docker run --rm -it -v ~/.tldr/:/root/.tldr/ nutellinoit/tldr'`) and as a [Snap package](https://snapcraft.io/tldr) (`sudo snap install tldr`).
+
+### Other console clients
 
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|---------------------------|
@@ -28,7 +34,7 @@ For a more convenient access, though, several dedicated **client applications** 
 | [k3mist / tldr](https://github.com/k3mist/tldr)  | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
 | [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | not available yet
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py```
-| [nutellinoit / tldr-docker](https://github.com/nutellinoit/tldr-docker) | Docker (wrapper of the Node.js client) | ```alias tldr='docker run --rm -it -v ~/.tldr/:/root/.tldr/ nutellinoit/tldr'``` <br/> (on the first run, will download the [image](https://hub.docker.com/r/nutellinoit/tldr) from Docker Hub)
+| [pepa65 / tldr-bash-client](https://github.com/pepa65/tldr-bash-client) | Bash | ```bpkg install pepa65/tldr```
 | [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
 | [pranavraja / tldr](https://github.com/pranavraja/tldr) | Go | ```go get github.com/pranavraja/tldr``` <br/> (or [platform binaries](https://github.com/pranavraja/tldr/releases))
 | [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | installation via script
@@ -38,7 +44,6 @@ For a more convenient access, though, several dedicated **client applications** 
 | [RosalesJ / tldr-ocaml](https://github.com/RosalesJ/tldr-ocaml) | OCaml | ```opam install tldr```
 | [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```
 | [tldr-pages / tldr-cpp-client](https://github.com/tldr-pages/tldr-cpp-client) | C++ | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
-| [tldr-pages / tldr-node-client](https://github.com/tldr-pages/tldr-node-client) | Node.js | ```npm install -g tldr```
 | [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr```
 | [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 

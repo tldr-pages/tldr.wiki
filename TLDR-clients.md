@@ -19,27 +19,28 @@ For a more convenient access, though, several dedicated **client applications** 
 
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|---------------------------|
-| [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
+| [accatyyc / tldr-man](https://github.com/accatyyc/tldr-man) | man | not available yet
+| [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
+| [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer```
-| [hterkelsen / tldr ](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
-| [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | not available yet
-| [k3mist / tldr](https://github.com/k3mist/tldr)  | Go | ```go get bitbucket.org/djr2/tldr``` <br> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
-| [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py```
-| [nutellinoit / tldr-docker](https://github.com/nutellinoit/tldr-docker) | Docker (wrapper of the Node.js client) | ```alias tldr='docker run --rm -it -v ~/.tldr/:/root/.tldr/ nutellinoit/tldr'``` <br> (on the first run, will download the [image](https://hub.docker.com/r/nutellinoit/tldr) from Docker Hub)
-| [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
-| [pranavraja / tldr](https://github.com/pranavraja/tldr)  | Go Lang | ```go get github.com/pranavraja/tldr``` <br> (or [platform binaries](https://github.com/pranavraja/tldr/releases))
-| [raylee / tldr](https://github.com/raylee/tldr) | Portable /bin/sh | installation via ```curl``` or manually saving the script
-| [RosalesJ / tldr-ocaml](https://github.com/RosalesJ/tldr-ocaml) | OCaml | ```opam install tldr```
-| [rilut / rust-tldr ](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
-| [shoichikaji / perl-tldr](https://github.com/shoichikaji/perl-tldr) | Perl | ``` cpanm -nq App::tldr ```
 | [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) | Elixir | binaries not yet available
-| [tldr-pages / tldr-cpp-client](https://github.com/tldr-pages/tldr-cpp-client) | C++ | Brew: ```brew install tldr```<br>Macports: ```port install tldr-cpp-client```
+| [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
+| [k3mist / tldr](https://github.com/k3mist/tldr)  | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
+| [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | not available yet
+| [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py```
+| [nutellinoit / tldr-docker](https://github.com/nutellinoit/tldr-docker) | Docker (wrapper of the Node.js client) | ```alias tldr='docker run --rm -it -v ~/.tldr/:/root/.tldr/ nutellinoit/tldr'``` <br/> (on the first run, will download the [image](https://hub.docker.com/r/nutellinoit/tldr) from Docker Hub)
+| [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
+| [pranavraja / tldr](https://github.com/pranavraja/tldr) | Go | ```go get github.com/pranavraja/tldr``` <br/> (or [platform binaries](https://github.com/pranavraja/tldr/releases))
+| [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | installation via script
+| [psibi / tldr-hs](https://github.com/psibi/tldr-hs) | Haskell | ```stack install tldr```
+| [raylee / tldr](https://github.com/raylee/tldr) | POSIX Shell | installation via ```curl``` or manually saving the script
+| [rilut / rust-tldr](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
+| [RosalesJ / tldr-ocaml](https://github.com/RosalesJ/tldr-ocaml) | OCaml | ```opam install tldr```
+| [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm -nq App::tldr```
+| [tldr-pages / tldr-cpp-client](https://github.com/tldr-pages/tldr-cpp-client) | C++ | Brew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
 | [tldr-pages / tldr-node-client](https://github.com/tldr-pages/tldr-node-client) | Node.js | ```npm install -g tldr```
 | [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr```
-| [YellowApple / tldrb ](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
-| [accatyyc / tldr-man ](https://github.com/accatyyc/tldr-man) | man | not available yet
-| [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
-| [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | installation via script
+| [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 
 ## Mobile clients
 
@@ -60,7 +61,7 @@ For a more convenient access, though, several dedicated **client applications** 
 | Application | Language | Source code | Installation instructions |
 |------------ |----------|-------------|---------------------------|
 | [Alfred](https://www.alfredapp.com) | Python | [cs1707 / tldr-alfred](https://github.com/cs1707/tldr-alfred)
-| [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | open `Preferences` / `Downloads` / `User Contributed` <br> find `tldr pages` in the list
+| [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | open `Preferences` / `Downloads` / `User Contributed` <br/> find `tldr pages` in the list
 | Emacs | Emacs Lisp | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa)
 | Slack | Rust | [tldr-slack-bot](https://github.com/ex0dus-0x/tldr-slack-bot) | Add a [bot user](https://api.slack.com/bot-users) to workspace, obtain API key, compile repository with `cargo` and execute.
 | Telegram | JavaScript | [tldr-telegram](https://github.com/fuerbringer/tldr-telegram) | Add the [bot on Telegram](https://t.me/tldr_pages_bot) or [follow the installation instructions](https://github.com/fuerbringer/tldr-telegram#installing--getting-started).

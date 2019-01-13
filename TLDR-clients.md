@@ -44,7 +44,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [rilut / rust-tldr](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
 | [RosalesJ / tldr-ocaml](https://github.com/RosalesJ/tldr-ocaml) | OCaml | ```opam install tldr```
 | [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```
-| [tldr-pages / tldr-cpp-client](https://github.com/tldr-pages/tldr-cpp-client) | C++ | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
+| [tldr-pages / tldr-cpp-client](https://github.com/tldr-pages/tldr-cpp-client) | C++ | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```<br/>ArchLinux: ```pacman -S tldr```
 | [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr```
 | [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 

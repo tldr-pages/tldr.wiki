@@ -1,0 +1,40 @@
+The following are some ideas for potential projects to submit to the [Season of Docs](https://developers.google.com/season-of-docs/) program.
+
+# Content projects
+
+### Move duplicate pages from `linux/` and `osx/` into `common/`
+- **Summary**:
+- **Required skills**:
+- **Difficulty**:
+- **Potential mentors**:
+
+### Implement new syntax for pages
+- **Summary**: (WIP) see [#958](https://github.com/tldr-pages/tldr/issues/958)
+- **Required skills**:
+- **Difficulty**:
+- **Potential mentors**: [@waldyrious](https://github.com/waldyrious)
+
+### Completeness: create missing pages
+- **Summary**:
+  - [#2213](https://github.com/tldr-pages/tldr/issues/2213) (GNU Core Utilities);
+  - [#2214](https://github.com/tldr-pages/tldr/issues/2214) (util-linux);
+  - [#1162](https://github.com/tldr-pages/tldr/issues/1162) ("Who needs a GUI?" article)
+  - individual "page request" issues marked with the [help wanted](https://github.com/tldr-pages/tldr/labels/help%20wanted) label.
+- **Required skills**:
+- **Difficulty**:
+- **Potential mentors**: 
+
+# Coding projects
+
+### Implement multi-language support for clients
+- **Summary**:
+- **Required skills**:
+- **Difficulty**:
+- **Potential mentors**:
+
+### Convert the linter from lex/yacc to ____
+- **Summary**:
+- **Required skills**:
+- **Difficulty**:
+- **Potential mentors**:
+

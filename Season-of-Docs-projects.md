@@ -6,7 +6,7 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Summary**:
 - **Required skills**:
 - **Difficulty**:
-- **Potential mentors**:
+- **Potential mentors**: [@pxgamer](https://github.com/pxgamer)?
 
 ### Implement new syntax for pages
 - **Summary**: (WIP) see [#958](https://github.com/tldr-pages/tldr/issues/958)
@@ -30,11 +30,11 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Summary**:
 - **Required skills**:
 - **Difficulty**:
-- **Potential mentors**:
+- **Potential mentors**: [@agnivade](https://github.com/agnivade)?
 
 ### Convert the linter from lex/yacc to ____
 - **Summary**:
 - **Required skills**:
 - **Difficulty**:
-- **Potential mentors**:
+- **Potential mentors**: [@sbrl](https://github.com/sbrl)?
 

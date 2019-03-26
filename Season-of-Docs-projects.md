@@ -31,7 +31,7 @@ The following are some ideas for potential projects to submit to the [Season of 
   - individual "page request" issues marked with the [help wanted](https://github.com/tldr-pages/tldr/labels/help%20wanted) label. Potential scope for writing code to check coverage against lists (#1070), but this is not required.
 - **Required skills**:
 - **Difficulty**:
-- **Potential mentors**: @sbrl
+- **Potential mentors**: [@sbrl](https://github.com/sbrl)
 
 # Coding projects
 
@@ -45,5 +45,5 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Summary**:
 - **Required skills**:
 - **Difficulty**:
-- **Potential mentors**: [@sbrl](https://github.com/sbrl)?
+- **Potential mentors**: [@sbrl](https://github.com/sbrl)
 

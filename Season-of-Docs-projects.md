@@ -36,10 +36,10 @@ The following are some ideas for potential projects to submit to the [Season of 
 # Coding projects
 
 ### Implement multi-language support for clients
-- **Summary**:
-- **Required skills**:
-- **Difficulty**:
-- **Potential mentors**: [@agnivade](https://github.com/agnivade)?
+- **Summary**: The node client does not have the ability to show pages from different languages. We already have the translated pages in our repo. The client just needs to consume the language info and show the correct page. Please see https://github.com/tldr-pages/tldr/blob/master/CLIENT-SPECIFICATION.md#language for more info on how to consume this information.
+- **Required skills**: Node, JS
+- **Difficulty**: Easy
+- **Potential mentors**: [@agnivade](https://github.com/agnivade) for node client
 
 ### Convert the linter from lex/yacc to ____
 - **Summary**: Convert our current unmaintainable into something that's more maintainable and understood by more people. It is suggested that [this npm package](https://www.npmjs.com/package/nearley) be investigated as a starting point, but using Javascript is not required.

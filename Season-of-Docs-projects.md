@@ -28,7 +28,7 @@ The following are some ideas for potential projects to submit to the [Season of 
   - [#2213](https://github.com/tldr-pages/tldr/issues/2213) (GNU Core Utilities);
   - [#2214](https://github.com/tldr-pages/tldr/issues/2214) (util-linux);
   - [#1162](https://github.com/tldr-pages/tldr/issues/1162) ("Who needs a GUI?" article)
-  - individual "page request" issues marked with the [help wanted](https://github.com/tldr-pages/tldr/labels/help%20wanted) label. Potential scope for writing code to check coverage against lists.
+  - individual "page request" issues marked with the [help wanted](https://github.com/tldr-pages/tldr/labels/help%20wanted) label. Potential scope for writing code to check coverage against lists (#1070), but this is not required.
 - **Required skills**:
 - **Difficulty**:
 - **Potential mentors**: @sbrl

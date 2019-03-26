@@ -14,6 +14,15 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Difficulty**:
 - **Potential mentors**: [@waldyrious](https://github.com/waldyrious)
 
+### Merge the lists of clients on the wiki, the README and the website
+- **Summary**:
+  - README: https://github.com/tldr-pages/tldr/blob/master/README.md#clients
+  - Wiki: https://github.com/tldr-pages/tldr/wiki/TLDR-clients
+  - Website: https://tldr.sh/#installation
+- **Required skills**:
+- **Difficulty**:
+- **Potential mentors**: [@waldyrious](https://github.com/waldyrious)
+
 ### Completeness: create missing pages
 - **Summary**:
   - [#2213](https://github.com/tldr-pages/tldr/issues/2213) (GNU Core Utilities);

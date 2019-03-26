@@ -42,8 +42,8 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Potential mentors**: [@agnivade](https://github.com/agnivade)?
 
 ### Convert the linter from lex/yacc to ____
-- **Summary**:
-- **Required skills**:
-- **Difficulty**:
+- **Summary**: Convert our current unmaintainable into something that's more maintainable and understood by more people. It is suggested that [this npm package](https://www.npmjs.com/package/nearley) be investigated as a starting point, but using Javascript is not required.
+- **Required skills**: knowledge of parsing
+- **Difficulty**: challenging
 - **Potential mentors**: [@sbrl](https://github.com/sbrl)
 

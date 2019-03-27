@@ -10,8 +10,8 @@ The following are some ideas for potential projects to submit to the [Season of 
 
 ### Implement new syntax for pages
 - **Summary**: (WIP) see [#958](https://github.com/tldr-pages/tldr/issues/958)
-- **Required skills**:
-- **Difficulty**:
+- **Required skills**: Markdown formatting; asynchronous coordination of multiple stakeholders (client authors, PR submitters, project maintainers, etc.)
+- **Difficulty**: challenging
 - **Potential mentors**: [@waldyrious](https://github.com/waldyrious)
 
 ### Merge the lists of clients on the wiki, the README and the website

@@ -3,8 +3,7 @@ The following are some ideas for potential projects to submit to the [Season of 
 # Content projects
 
 ### Move duplicate pages from `linux/` and `osx/` into `common/`
-- **Summary**: TBD
-  Note: We will want to check not just for availability, but for compatible interfaces as well (e.g. GNU vs. BSD versions of the same tool).
+- **Summary**:
 - **Required skills**:
 - **Difficulty**:
 - **Potential mentors**: [@pxgamer](https://github.com/pxgamer)?
@@ -45,12 +44,11 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Summary**: Pages now support adding a link to the tool's homepage, but many are still lacking it.
   The goal of this project is to ensure all pages have a link that people can follow to learn more about the tool and explore more comprehensive documentation.
   For reference, see the following PRs where multiple links have been added:
-  - ...
-  - ...
-  - ...
-- **Required skills**: Web research
+  - #2660
+  - #2684
+- **Required skills**: Web research, basic GitHub skills
 - **Difficulty**: easy
-- **Potential mentors**:
+- **Potential mentors**: [@sbrl](https://github.com/sbrl)
 
 # Coding projects
 

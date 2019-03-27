@@ -3,7 +3,8 @@ The following are some ideas for potential projects to submit to the [Season of 
 # Content projects
 
 ### Move duplicate pages from `linux/` and `osx/` into `common/`
-- **Summary**:
+- **Summary**: TBD
+  Note: We will want to check not just for availability, but for compatible interfaces as well (e.g. GNU vs. BSD versions of the same tool).
 - **Required skills**:
 - **Difficulty**:
 - **Potential mentors**: [@pxgamer](https://github.com/pxgamer)?

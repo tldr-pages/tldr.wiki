@@ -40,6 +40,17 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Difficulty**: easy/medium
 - **Potential mentors**: [@sbrl](https://github.com/sbrl)
 
+### Add links to all existing pages
+- **Summary**: Pages now support adding a link to the tool's homepage, but many are still lacking it.
+  The goal of this project is to ensure all pages have a link that people can follow to learn more about the tool and explore more comprehensive documentation.
+  For reference, see the following PRs where multiple links have been added:
+  - ...
+  - ...
+  - ...
+- **Required skills**: Web research
+- **Difficulty**: easy
+- **Potential mentors**:
+
 # Coding projects
 
 ### Implement multi-language support for the node client

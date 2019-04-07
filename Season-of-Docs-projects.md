@@ -1,4 +1,4 @@
-The following are some ideas for potential projects to submit to the [Season of Docs](https://developers.google.com/season-of-docs/) program.
+The following are some ideas for potential projects to submit to the [Season of Docs](https://developers.google.com/season-of-docs/) program. See also the [list of projects](https://github.com/tldr-pages/tldr/wiki/Coding-projects) for the coding programs like GSoC or CCI.
 
 ### Move duplicate pages from `linux/` and `osx/` into `common/`
 - **Summary**: TBD

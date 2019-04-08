@@ -25,7 +25,7 @@ The following are some ideas for potential projects to submit to the [Season of 
   - Website: https://tldr.sh/#installation
 - **Required skills**: markdown formatting; git(hub)
 - **Difficulty**: easy
-- **Potential mentors**: [@waldyrious](https://github.com/waldyrious),[@mebeim](https://github.com/mebeim)
+- **Potential mentors**: [@waldyrious](https://github.com/waldyrious), [@mebeim](https://github.com/mebeim)
 
 ### Completeness: create missing pages
 - **Summary**: tldr pages are not limited to the tools available in popular systems (either installed by default or available in the software repositories); that said, comparing completeness against well-known collections of CLI tools is a good way to ensure coverage of the needs of most users.

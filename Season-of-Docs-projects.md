@@ -1,4 +1,4 @@
-The following are some ideas for potential projects to submit to the [Season of Docs](https://developers.google.com/season-of-docs/) program. See also the [list of projects](https://github.com/tldr-pages/tldr/wiki/Coding-projects) for the coding programs like GSoC or CCI.
+The following are some ideas for potential projects to submit to the [Season of Docs](https://developers.google.com/season-of-docs/) program. See also the [list of projects](https://github.com/tldr-pages/tldr/wiki/Coding-projects) for the coding programs like GSoC or GCI.
 
 ### Implement new syntax for pages
 - **Summary**: (WIP) see [#958](https://github.com/tldr-pages/tldr/issues/958)

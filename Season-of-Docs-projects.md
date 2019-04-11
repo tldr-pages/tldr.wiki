@@ -10,7 +10,7 @@ The following are some ideas for potential projects to submit to the [Season of 
   The main goal of this project is to reach full parity with various popular sets of CLI tools, and is comprised of several sub-goals:
   - Create all missing pages from the GNU Core Utilities ([#2213](https://github.com/tldr-pages/tldr/issues/2213))
   - Create all missing pages from util-linux ([#2214](https://github.com/tldr-pages/tldr/issues/2214))
-  - Create all missing pages from the "Who needs a GUI?" article ([#1162](https://github.com/tldr-pages/tldr/issues/1162))
+  - Create all missing pages from the _"Who needs a GUI?"_ article ([#1162](https://github.com/tldr-pages/tldr/issues/1162))
   - **Extended goals:**
     - Create pages for the individual "page request" issues marked with the [help wanted](https://github.com/tldr-pages/tldr/labels/help%20wanted) label.
     - Implement an automated check to test and report coverage against lists ([#1070](https://github.com/tldr-pages/tldr/issues/1070))
@@ -25,8 +25,8 @@ The following are some ideas for potential projects to submit to the [Season of 
   The final list can live at either of the three existing places, or at a new location (e.g. a new `CLIENTS.md` file).
   The existing locations should either embed or link to the unified list.<br/>
   Links to the existing lists:
-  - README: https://github.com/tldr-pages/tldr/blob/master/README.md#clients
-  - Wiki: https://github.com/tldr-pages/tldr/wiki/TLDR-clients
+  - README: [tldr-pages/tldr:README.md#clients](https://github.com/tldr-pages/tldr/blob/master/README.md#clients)
+  - Wiki: [tldr-pages/tldr/wiki/TLDR-clients](https://github.com/tldr-pages/tldr/wiki/TLDR-clients)
   - Website: https://tldr.sh/#installation
 - **Required skills**: markdown formatting; collaborative development using git and GitHub
 - **Potential mentors**: [@waldyrious](https://github.com/waldyrious), [@mebeim](https://github.com/mebeim)
@@ -35,7 +35,7 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Summary**: Pages now support adding a link to the tool's homepage, but many are still lacking it.
   The goal of this project is to ensure all pages have a link that people can follow to learn more about the tool and explore more comprehensive documentation.
   For reference, see the following PRs where multiple links have been added:
-  - #2660
-  - #2684
+  - [#2660](https://github.com/tldr-pages/tldr/pull/2660)
+  - [#2684](https://github.com/tldr-pages/tldr/pull/2684)
 - **Required skills**: Web research; collaborative development using git and GitHub
 - **Potential mentors**: [@sbrl](https://github.com/sbrl)

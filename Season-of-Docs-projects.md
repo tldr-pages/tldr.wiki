@@ -18,6 +18,12 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Required skills**: Interpreting manpages; experimenting with CLI tools (possibly in multiple systems)
 - **Potential mentors**: [@sbrl](https://github.com/sbrl), [@pxgamer](https://github.com/pxgamer)
 
+---
+
+*Projects listed below are here for reference and not part of this year's Season of Code.*
+
+---
+
 ### Merge the lists of clients on the wiki, the README and the website
 - **Summary**: There are currently three lists of clients, each maintained independently.
   We want the client lists to live at a single place, so that the lists won't get out of sync nor outdated.

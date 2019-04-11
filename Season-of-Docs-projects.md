@@ -6,20 +6,6 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Difficulty**: challenging
 - **Potential mentors**: [@waldyrious](https://github.com/waldyrious)
 
-### Merge the lists of clients on the wiki, the README and the website
-- **Summary**: There are currently three lists of clients, each maintained independently.
-  We want the client lists to live at a single place, so that the lists won't get out of sync nor outdated.
-  The goal is to merge the three lists without losing any relevant information, but keeping it readable.
-  The final list can live at either of the three existing places, or at a new location (e.g. a new `CLIENTS.md` file).
-  The existing locations should either embed or link to the unified list.<br/>
-  Links to the existing lists:
-  - README: https://github.com/tldr-pages/tldr/blob/master/README.md#clients
-  - Wiki: https://github.com/tldr-pages/tldr/wiki/TLDR-clients
-  - Website: https://tldr.sh/#installation
-- **Required skills**: markdown formatting; git(hub)
-- **Difficulty**: easy
-- **Potential mentors**: [@waldyrious](https://github.com/waldyrious), [@mebeim](https://github.com/mebeim)
-
 ### Completeness: create missing pages
 - **Summary**: tldr pages are not limited to the tools available in popular systems (either installed by default or available in the software repositories); that said, comparing completeness against well-known collections of CLI tools is a good way to ensure coverage of the needs of most users.
   The main goal of this project is to reach full parity with various popular sets of CLI tools, and is comprised of several sub-goals:
@@ -33,6 +19,20 @@ The following are some ideas for potential projects to submit to the [Season of 
 - **Required skills**: Interpreting manpages; experimenting with CLI tools (possibly in multiple systems)
 - **Difficulty**: easy/medium
 - **Potential mentors**: [@sbrl](https://github.com/sbrl), [@pxgamer](https://github.com/pxgamer)
+
+### Merge the lists of clients on the wiki, the README and the website
+- **Summary**: There are currently three lists of clients, each maintained independently.
+  We want the client lists to live at a single place, so that the lists won't get out of sync nor outdated.
+  The goal is to merge the three lists without losing any relevant information, but keeping it readable.
+  The final list can live at either of the three existing places, or at a new location (e.g. a new `CLIENTS.md` file).
+  The existing locations should either embed or link to the unified list.<br/>
+  Links to the existing lists:
+  - README: https://github.com/tldr-pages/tldr/blob/master/README.md#clients
+  - Wiki: https://github.com/tldr-pages/tldr/wiki/TLDR-clients
+  - Website: https://tldr.sh/#installation
+- **Required skills**: markdown formatting; git(hub)
+- **Difficulty**: easy
+- **Potential mentors**: [@waldyrious](https://github.com/waldyrious), [@mebeim](https://github.com/mebeim)
 
 ### Add links to all existing pages
 - **Summary**: Pages now support adding a link to the tool's homepage, but many are still lacking it.

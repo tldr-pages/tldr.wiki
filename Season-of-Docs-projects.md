@@ -2,8 +2,7 @@ The following are some ideas for potential projects to submit to the [Season of 
 
 ### Implement new syntax for pages
 - **Summary**: (WIP) see [#958](https://github.com/tldr-pages/tldr/issues/958)
-- **Required skills**: Markdown formatting; asynchronous coordination of multiple stakeholders (client authors, PR submitters, project maintainers, etc.)
-- **Difficulty**: challenging
+- **Required skills**: Markdown formatting; basic scripting of repetitive tasks; asynchronous coordination of multiple stakeholders in an open, collaborative ecosystem (client authors, PR submitters, project maintainers, etc.)
 - **Potential mentors**: [@waldyrious](https://github.com/waldyrious)
 
 ### Completeness: create missing pages
@@ -17,7 +16,6 @@ The following are some ideas for potential projects to submit to the [Season of 
     - Implement an automated check to test and report coverage against lists ([#1070](https://github.com/tldr-pages/tldr/issues/1070))
     - Merge duplicate pages from `linux/` and `osx/` into `common/` (checking not just for availability, but for compatible interfaces as well -- e.g. GNU vs. BSD versions of the same tool).
 - **Required skills**: Interpreting manpages; experimenting with CLI tools (possibly in multiple systems)
-- **Difficulty**: easy/medium
 - **Potential mentors**: [@sbrl](https://github.com/sbrl), [@pxgamer](https://github.com/pxgamer)
 
 ### Merge the lists of clients on the wiki, the README and the website
@@ -30,8 +28,7 @@ The following are some ideas for potential projects to submit to the [Season of 
   - README: https://github.com/tldr-pages/tldr/blob/master/README.md#clients
   - Wiki: https://github.com/tldr-pages/tldr/wiki/TLDR-clients
   - Website: https://tldr.sh/#installation
-- **Required skills**: markdown formatting; git(hub)
-- **Difficulty**: easy
+- **Required skills**: markdown formatting; collaborative development using git and GitHub
 - **Potential mentors**: [@waldyrious](https://github.com/waldyrious), [@mebeim](https://github.com/mebeim)
 
 ### Add links to all existing pages
@@ -40,6 +37,5 @@ The following are some ideas for potential projects to submit to the [Season of 
   For reference, see the following PRs where multiple links have been added:
   - #2660
   - #2684
-- **Required skills**: Web research, basic GitHub skills
-- **Difficulty**: easy
+- **Required skills**: Web research; collaborative development using git and GitHub
 - **Potential mentors**: [@sbrl](https://github.com/sbrl)

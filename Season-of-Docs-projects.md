@@ -30,7 +30,7 @@ Relevant links:
 Markdown formatting; basic scripting of repetitive tasks; asynchronous coordination of multiple stakeholders in an open, collaborative ecosystem (client authors, PR submitters, project maintainers, etc.).
 
 #### Potential mentors
-- ...
+- [@mebeim](https://github.com/mebeim)
 
 ### Completeness: create missing pages
 

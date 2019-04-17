@@ -22,7 +22,7 @@ Extended goals:
 
 Relevant links:
 - [CONTRIBUTING.md § markdown format](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING.md#markdown-format): the primary specification of the current syntax
-- [style-guide.md](https://github.com/tldr-pages/tldr/blob/master/contributing-guides/style-guide.md): a more detailed of the current syntax
+- [style-guide.md](https://github.com/tldr-pages/tldr/blob/master/contributing-guides/style-guide.md): a more detailed description of the current syntax
 - [Issues labeled "syntax"](https://github.com/tldr-pages/tldr/labels/syntax): proposed enhancements to the current syntax that hopefully would be addressed by this project
 - [PR #958](https://github.com/tldr-pages/tldr/issues/958): a concrete proposal for such a syntax update. The discussion in that pull request contains many relevant points that this project should address.
 
@@ -30,7 +30,7 @@ Relevant links:
 Markdown formatting; basic scripting of repetitive tasks; asynchronous coordination of multiple stakeholders in an open, collaborative ecosystem (client authors, PR submitters, project maintainers, etc.).
 
 #### Potential mentors
-- [@waldyrious](https://github.com/waldyrious)
+- ...
 
 ### Completeness: create missing pages
 

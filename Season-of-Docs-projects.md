@@ -2,7 +2,7 @@ The following are some ideas for potential projects to submit to the [Season of 
 
 ### Implement new syntax for pages
 
-**Summary**: The main goal of this project is to modernize and properly specify a complete, extensible and unambiguous syntax for tldr-pages. It is expected that this PR would build upon the work initiated in [PR #958](https://github.com/tldr-pages/tldr/issues/958).
+**Summary**: The main goal of this project is to modernize and properly specify a complete, extensible and unambiguous syntax for tldr-pages. It is expected that this project would build upon the work initiated in [PR #958](https://github.com/tldr-pages/tldr/issues/958).
 
 **Context / problem statement**: The current syntax of tldr-pages entries was decided early on in the project, and all the different clients have been implemented based on that loose specification. Unfortunately, this results in several setbacks that have prevented the project to evolve to satisfy needs identified by the community. In particular, the current syntax:
 - is quite loose and underspecified, which ironically leads to some rigidity and lack of extensibility, because any improvement requires all the clients to be updated individually

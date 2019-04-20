@@ -2,25 +2,28 @@ The following are some ideas for potential projects to submit to the [Season of 
 
 ### Implement new syntax for pages
 
-**Summary**: The main goal of this project is to modernize and properly specify a complete, extensible and unambiguous syntax for tldr-pages. It is expected that this project would build upon the work initiated in [PR #958](https://github.com/tldr-pages/tldr/issues/958).
+#### Summary
+The main goal of this project is to modernize and properly specify a complete, extensible and unambiguous syntax for tldr-pages. It is expected that this project would build upon the work initiated in [PR #958](https://github.com/tldr-pages/tldr/issues/958).
 
-**Context / problem statement**: The current syntax of tldr-pages entries was decided early on in the project, and all the different clients have been implemented based on that loose specification. Unfortunately, this results in several setbacks that have prevented the project to evolve to satisfy needs identified by the community. In particular, the current syntax:
+#### Context / problem statement
+The current syntax of tldr-pages entries was decided early on in the project, and all the different clients have been implemented based on that loose specification. Unfortunately, this results in several setbacks that have prevented the project to evolve to satisfy needs identified by the community. In particular, the current syntax:
 - is quite loose and underspecified, which ironically leads to some rigidity and lack of extensibility, because any improvement requires all the clients to be updated individually
 - is based on markdown, but not fully compliant with it; this means pages can't be properly rendered by regular markdown processors and produce semantically meaningful output
 - fails to adhere to common command line usage specification patterns, e.g. those defined by the [docopt](http://docopt.org/) project
 - has quirks such as the need for backticks around commands that make both authoring and reading the pages more cumbersome than necessary.
 
-**Project goals**: successfully completing this project would entail fulfilling the following goals:
+#### Project goals
+Successfully completing this project would entail fulfilling the following goals:
 - A well-defined syntax should be specified, that resolves all the issues identified so far with the current syntax, or at least reaches reasonable compromises for conflicting requirements, if there are any.
 - The major clients (node.js, python, ...) should support this new syntax.
 - All existing pages in the repository should be converted to this new syntax.
 - A new linter should be put in place to automatically assess pull requests against the new syntax.
 
-Extended goals:
+##### Extended goals
 - Clients could simultaneously support both the new and the current syntax, during a transition period.
 - The content in the old format should remain available for clients that can't be updated, e.g. by publishing an archive of the old-syntax pages.
 
-Relevant links:
+#### Relevant links
 - [CONTRIBUTING.md § markdown format](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING.md#markdown-format): the primary specification of the current syntax
 - [style-guide.md](https://github.com/tldr-pages/tldr/blob/master/contributing-guides/style-guide.md): a more detailed description of the current syntax
 - [Issues labeled "syntax"](https://github.com/tldr-pages/tldr/labels/syntax): proposed enhancements to the current syntax that hopefully would be addressed by this project
@@ -37,6 +40,7 @@ Markdown formatting; basic scripting of repetitive tasks; asynchronous coordinat
 #### Summary
 tldr pages are not limited to the tools available in popular systems (either installed by default or available in the software repositories); that said, comparing completeness against well-known collections of CLI tools is a good way to ensure coverage of the needs of most users.
 
+#### Project goals
 The main goal of this project is to reach full parity with various popular sets of CLI tools, and is comprised of several sub-goals:
   - Create all missing pages from the GNU Core Utilities ([#2213](https://github.com/tldr-pages/tldr/issues/2213))
   - Create all missing pages from util-linux ([#2214](https://github.com/tldr-pages/tldr/issues/2214))

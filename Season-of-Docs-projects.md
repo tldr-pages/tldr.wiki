@@ -15,9 +15,9 @@ The current syntax of tldr-pages entries was decided early on in the project, an
 #### Project goals
 Successfully completing this project would entail fulfilling the following goals:
 - A well-defined syntax should be specified, that resolves all the issues identified so far with the current syntax, or at least reaches reasonable compromises for conflicting requirements, if there are any.
-- The major clients (node.js, python, ...) should support this new syntax.
-- All existing pages in the repository should be converted to this new syntax.
-- A new linter should be put in place to automatically assess pull requests against the new syntax.
+- The authors and contributors to the major clients (node.js, python, ...) should be contacted to make sure the new syntax is supported.
+- All existing pages in the repository should be converted to this new syntax
+- The syntax linting rules should be updated or rewritten, to allow automatically assessing pull requests against the new page format.
 
 ##### Extended goals
 - Clients could simultaneously support both the new and the current syntax, during a transition period.
@@ -30,7 +30,7 @@ Successfully completing this project would entail fulfilling the following goals
 - [PR #958](https://github.com/tldr-pages/tldr/issues/958): a concrete proposal for such a syntax update. The discussion in that pull request contains many relevant points that this project should address.
 
 #### Required skills
-Markdown formatting; basic scripting of repetitive tasks; asynchronous coordination of multiple stakeholders in an open, collaborative ecosystem (client authors, PR submitters, project maintainers, etc.).
+Markdown formatting; basic scripting of repetitive tasks; communication with multiple stakeholders in an open, collaborative ecosystem (client authors, PR submitters, project maintainers, etc.).
 
 #### Potential mentors
 - [@mebeim](https://github.com/mebeim)

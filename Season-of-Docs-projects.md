@@ -42,13 +42,14 @@ tldr pages are not limited to the tools available in popular systems (either ins
 
 #### Project goals
 The main goal of this project is to reach full parity with various popular sets of CLI tools, and is comprised of several sub-goals:
-  - Create all missing pages from the GNU Core Utilities ([#2213](https://github.com/tldr-pages/tldr/issues/2213))
-  - Create all missing pages from util-linux ([#2214](https://github.com/tldr-pages/tldr/issues/2214))
-  - Create all missing pages from the _"Who needs a GUI?"_ article ([#1162](https://github.com/tldr-pages/tldr/issues/1162))
+  - Create all missing pages from the GNU Core Utilities (`coreutils`). Tracked in [#2213](https://github.com/tldr-pages/tldr/issues/2213).
+  - Create all missing pages from util-linux. Tracked in [#2214](https://github.com/tldr-pages/tldr/issues/2214).
+  - Create all missing pages from the _"Who needs a GUI?"_ article. Tracked in [#1162](https://github.com/tldr-pages/tldr/issues/1162).
 
 ##### Extended goals
 - Create pages for the individual "page request" issues marked with the [help wanted](https://github.com/tldr-pages/tldr/labels/help%20wanted) label.
-- Implement an automated check to test and report coverage against lists ([#1070](https://github.com/tldr-pages/tldr/issues/1070))
+- Achieve +90% coverage in the compound coverage meter on [this spreadsheet](https://docs.google.com/spreadsheets/d/1d6fWrgbjxdXcGLLuTKeWW032-UtKFe25U2Lq_isOovE/edit#gid=0) (includes the lists above and several others).
+- Implement an automated check to test and report coverage against various lists. Tracked in [#1070](https://github.com/tldr-pages/tldr/issues/1070).
 - Merge duplicate pages from `linux/` and `osx/` into `common/` (checking not just for availability, but for compatible interfaces as well -- e.g. GNU vs. BSD versions of the same tool).
 
 #### Required skills

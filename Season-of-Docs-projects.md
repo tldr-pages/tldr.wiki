@@ -9,7 +9,7 @@ The main goal of this project is to modernize and properly specify a complete, e
 The current syntax of tldr-pages entries was decided early on in the project, and all the different clients have been implemented based on that loose specification. Unfortunately, this results in several setbacks that have prevented the project to evolve to satisfy needs identified by the community. In particular, the current syntax:
 - is quite loose and underspecified, which ironically leads to some rigidity and lack of extensibility, because any improvement requires all the clients to be updated individually
 - is based on markdown, but not fully compliant with it; this means pages can't be properly rendered by regular markdown processors and produce semantically meaningful output
-- fails to adhere to common command line usage specification patterns, e.g. those defined by the [docopt](http://docopt.org/) project
+- fails to adhere to common command line usage description patterns, e.g. the POSIX [Utility Argument Syntax](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap12.html#tag_12_01) and the specification defined by the [docopt](http://docopt.org/) project
 - has quirks such as the need for backticks around commands that make both authoring and reading the pages more cumbersome than necessary.
 
 #### Project goals

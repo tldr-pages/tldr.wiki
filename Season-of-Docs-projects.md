@@ -44,7 +44,7 @@ tldr pages are not limited to the tools available in popular systems (either ins
 The main goal of this project is to reach full parity with various popular sets of CLI tools, and is comprised of several sub-goals:
   - Create all missing pages from the GNU Core Utilities (`coreutils`). Tracked in [#2213](https://github.com/tldr-pages/tldr/issues/2213).
   - Create all missing pages from util-linux. Tracked in [#2214](https://github.com/tldr-pages/tldr/issues/2214).
-  - Create all missing pages from the _"Who needs a GUI?"_ article. Tracked in [#1162](https://github.com/tldr-pages/tldr/issues/1162).
+  - Create all missing pages from the _"[Who needs a GUI?](https://www.networkworld.com/article/3091139/who-needs-a-gui-how-to-live-in-a-linux-terminal.html)"_ article. Tracked in [#1162](https://github.com/tldr-pages/tldr/issues/1162).
 
 ##### Extended goals
 - Create pages for the individual "page request" issues marked with the [help wanted](https://github.com/tldr-pages/tldr/labels/help%20wanted) label.

@@ -1,12 +1,12 @@
-The following are some ideas for potential projects to submit to the [Season of Docs](https://developers.google.com/season-of-docs/) program. See also the [list of projects](https://github.com/tldr-pages/tldr/wiki/Coding-projects) for the coding programs like GSoC or GCI.
+The **tldr-pages** project is participating in the [Season of Docs 2019](https://developers.google.com/season-of-docs/) program. The following are some ideas for potential projects that technical writers can apply to work on. Feel free to reach out to our community chat room on [Gitter](https://gitter.im/tldr-pages/tldr) for any additional information or clarifications.
 
-### Implement new syntax for pages
+### Project: Implement new syntax for pages
 
 #### Summary
 The main goal of this project is to modernize and properly specify a complete, extensible and unambiguous syntax for tldr-pages. It is expected that this project would build upon the work initiated in [PR #958](https://github.com/tldr-pages/tldr/issues/958).
 
 #### Context / problem statement
-The current syntax of tldr-pages entries was decided early on in the project, and all the different clients have been implemented based on that loose specification. Unfortunately, this results in several setbacks that have prevented the project to evolve to satisfy needs identified by the community. In particular, the current syntax:
+The [current syntax](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING.md#markdown-format) of tldr-pages entries was decided early on in the project, and all the different [clients](https://github.com/tldr-pages/tldr#clients) have been implemented based on that loose specification. Unfortunately, this results in several setbacks that have prevented the project to evolve to satisfy needs identified by the community. In particular, the current syntax:
 - is quite loose and underspecified, which ironically leads to some rigidity and lack of extensibility, because any improvement requires all the clients to be updated individually
 - is based on markdown, but not fully compliant with it; this means pages can't be properly rendered by regular markdown processors and produce semantically meaningful output
 - fails to adhere to common command line usage description patterns, e.g. the POSIX [Utility Argument Syntax](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap12.html#tag_12_01) and the specification defined by the [docopt](http://docopt.org/) project
@@ -26,7 +26,7 @@ Successfully completing this project would entail fulfilling the following goals
 #### Relevant links
 - [CONTRIBUTING.md § markdown format](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING.md#markdown-format): the primary specification of the current syntax
 - [style-guide.md](https://github.com/tldr-pages/tldr/blob/master/contributing-guides/style-guide.md): a more detailed description of the current syntax
-- [Issues labeled "syntax"](https://github.com/tldr-pages/tldr/labels/syntax): proposed enhancements to the current syntax that hopefully would be addressed by this project
+- [Issues labeled "syntax"](https://github.com/tldr-pages/tldr/labels/syntax): proposed enhancements to the current syntax that hopefully could be addressed once this project is complete.
 - [PR #958](https://github.com/tldr-pages/tldr/issues/958): a concrete proposal for such a syntax update. The discussion in that pull request contains many relevant points that this project should address.
 
 #### Required skills
@@ -35,7 +35,7 @@ Markdown formatting; basic scripting of repetitive tasks; communication with mul
 #### Potential mentors
 - [@mebeim](https://github.com/mebeim)
 
-### Completeness: create missing pages
+### Project: Completeness — create missing pages
 
 #### Summary
 tldr pages are not limited to the tools available in popular systems (either installed by default or available in the software repositories); that said, comparing completeness against well-known collections of CLI tools is a good way to ensure coverage of the needs of most users.
@@ -50,7 +50,7 @@ The main goal of this project is to reach full parity with various popular sets 
 - Create pages for the individual "page request" issues marked with the [help wanted](https://github.com/tldr-pages/tldr/labels/help%20wanted) label.
 - Achieve +90% coverage in the compound coverage meter on [this spreadsheet](https://docs.google.com/spreadsheets/d/1d6fWrgbjxdXcGLLuTKeWW032-UtKFe25U2Lq_isOovE/edit#gid=0) (includes the lists above and several others).
 - Implement an automated check to test and report coverage against various lists. Tracked in [#1070](https://github.com/tldr-pages/tldr/issues/1070).
-- Merge duplicate pages from `linux/` and `osx/` into `common/` (checking not just for availability, but for compatible interfaces as well -- e.g. GNU vs. BSD versions of the same tool).
+- Merge duplicate pages from `linux/` and `osx/` into `common/` (checking not just for availability, but for compatible interfaces as well — e.g. GNU vs. BSD versions of the same tool).
 
 #### Required skills
 Interpreting manpages; experimenting with CLI tools (possibly in multiple systems).
@@ -65,7 +65,7 @@ Interpreting manpages; experimenting with CLI tools (possibly in multiple system
 
 ---
 
-### Merge the lists of clients on the wiki, the README and the website
+### Project: Merge the lists of clients on the wiki, the README and the website
 
 #### Summary
 There are currently three lists of clients, each maintained independently.
@@ -86,7 +86,7 @@ Markdown formatting; collaborative development using git and GitHub.
 - [@waldyrious](https://github.com/waldyrious)
 - [@mebeim](https://github.com/mebeim)
 
-### Add links to all existing pages
+### Project: Add links to all existing pages
 
 #### Summary
 Pages now support adding a link to the tool's homepage, but many are still lacking it.
@@ -101,3 +101,7 @@ Web research; collaborative development using git and GitHub.
 
 #### Potential mentors
 - [@sbrl](https://github.com/sbrl)
+
+----
+
+*See also the [list of projects](https://github.com/tldr-pages/tldr/wiki/Coding-projects) for the coding programs like GSoC or GCI.*

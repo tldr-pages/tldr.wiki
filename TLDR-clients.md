@@ -11,7 +11,7 @@ For a more convenient access, though, several dedicated **client applications** 
 | [@hill](https://github.com/hill) | [**tldr-chrome**](https://github.com/hill/tldr-chrome) | Browser extension for Google Chrome, available at the [Chrome Web Store](https://chrome.google.com/webstore/detail/tldr-chrome/nnmlddkpgoecicoallmimonoboialpap)
 | [@duckduckgo](https://github.com/duckduckgo) | [**tldr_pages**](https://github.com/duckduckgo/zeroclickinfo-fathead/tree/master/lib/fathead/tldr_pages) | Sidebar shown on searches such as ["tldr tar"](https://duckduckgo.com/?q=tldr+tar) on the DuckDuckGo search engine
 | DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
-
+(https://github.com/Quadrillion-dev/gitpr)
 
 ## Console clients
 

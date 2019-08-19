@@ -1,3 +1,4 @@
+## Create a new issue if a page doesn't exist
 ```zsh
 # create a new issue if not found (requires hub cli client)
 # checks brew and cargo for homepage + description
@@ -12,3 +13,9 @@ function tld {
   hub -C $repo issue create -F <(echo "page request: $1\n\nAdd documentation for [$1]($info[1])\n$info[2]")
 }
 ```
+
+## Find pages that don't exist
+A script that finds pages that haven't been created yet can be found [here](https://gitlab.com/sbrl/bin/blob/master/tldr-missing-pages). It has 2 modes:
+
+ - `history` - Searches your ~/.bash_history
+ - `man` - Searches the installed man pages

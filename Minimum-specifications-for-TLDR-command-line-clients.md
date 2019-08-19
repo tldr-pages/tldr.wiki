@@ -16,3 +16,4 @@ We recommend that clients follow the same standards.
 
 - It should have installation instructions and setup requirements
 - It should list supported features
+- It should follow the [full client specification](https://github.com/tldr-pages/tldr/blob/master/CLIENT-SPECIFICATION.md)

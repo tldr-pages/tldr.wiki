@@ -22,7 +22,7 @@ A script that finds pages that haven't been created yet can be found [here](http
 
 ## Translation helper: find next page to translate
 
-A Python script that finds the next page (in alphabetical order) that needs to be translated from English to the chosen target language, copies it in the correct folder and opens it in the default text editor (i.e. the command `editor`). To use, simply download and run the script inside the `tldr` repository after cloning it.
+A Python script that finds the next page (in alphabetical order) that needs to be translated from English to the chosen target language, copies it in the correct folder and optionally opens it in the default text editor (i.e. the command `editor`). To use, simply download and run the script inside the `tldr` repository after cloning it.
 
 Script available here: [**tldr_translate_next_page.py**](https://gist.github.com/mebeim/6705adaa9997fec8f81bde7bd10eee5d).
 

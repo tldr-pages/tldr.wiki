@@ -15,7 +15,7 @@ function tld {
 ```
 
 ## Find pages that don't exist
-A script that finds pages that haven't been created yet can be found [here](https://gitlab.com/sbrl/bin/blob/master/tldr-missing-pages). It has 2 modes:
+A Bash shell script that finds pages that haven't been created yet can be found [here](https://gitlab.com/sbrl/bin/blob/master/tldr-missing-pages). It has 2 modes:
 
  - `history` - Searches your ~/.bash_history
  - `man` - Searches the installed man pages

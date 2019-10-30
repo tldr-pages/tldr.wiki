@@ -52,7 +52,6 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 
 | Client | Platform | Installation instructions |
 |--------|----------|---------------------------|
-| [gianasista / tldr-viewer](https://github.com/gianasista/tldr-viewer)| Android | [tldr-viewer on Google Play](https://play.google.com/store/apps/details?id=de.gianasista.tldr_viewer)
 | [hidroh / tldroid](https://github.com/hidroh/tldroid) | Android | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)
 | [freesuraj / TLDR](https://github.com/freesuraj/TLDR) | iOS | [TLDR Man Page in App Store](https://appsto.re/sg/IQ0-_.i)
 | [mflint / ios-tldr-viewer](https://github.com/mflint/ios-tldr-viewer) | iOS | [tldr-pages in App Store](https://itunes.apple.com/us/app/tldr-pages/id1071725095?ls=1&mt=8)

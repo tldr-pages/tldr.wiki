@@ -1,4 +1,4 @@
-_TL;DR pages are distributed under [MIT license](https://github.com/tldr-pages/tldr/blob/master/LICENSE.md), so you are free to implement clients for any platform. There is already a long [[list of clients|TLDR-clients]]._
+_tldr pages are distributed under [MIT license](https://github.com/tldr-pages/tldr/blob/master/LICENSE.md), so you are free to implement clients for any platform. There is already a long [[list of clients|tldr pages clients]]._
 
 ## Architecture
 
@@ -6,7 +6,7 @@ _TL;DR pages are distributed under [MIT license](https://github.com/tldr-pages/t
 - Within that folder there should be a subfolder for each supported platform.
 - Commands common for all platforms are listed in [common](https://github.com/tldr-pages/tldr/tree/master/pages/common) folder.
 
-Client should not load pages directly from the Github API, which has [rate limits](https://developer.github.com/v3/#rate-limiting). Instead they should load the page archive and/or page index from the static site https://tldr.sh:
+Clients should not load pages directly from the GitHub API, which has [rate limits](https://developer.github.com/v3/#rate-limiting). Instead they should load the page archive and/or page index from the static site https://tldr.sh:
 - Pages archive is available at [tldr.sh/assets/tldr.zip](https://tldr.sh/assets/tldr.zip)
 - Pages index is available at [tldr.sh/assets/index.json](https://tldr.sh/assets/index.json)
 

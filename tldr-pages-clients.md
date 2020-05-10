@@ -1,4 +1,4 @@
-The content of TLDR pages is openly available under the permissive MIT License. It can be accessed directly by downloading the [contents of this repository](https://github.com/tldr-pages/tldr/tree/master/pages) (there's a regularly updated archive available [here](https://github.com/tldr-pages/tldr-pages.github.io/blob/master/assets/tldr.zip)), or visiting the command pages individually on github.com — for example, here's [the page for the `tar` command](https://github.com/tldr-pages/tldr/blob/master/pages/common/tar.md).
+The content of tldr pages is openly available under the permissive MIT License. It can be accessed directly by downloading the [contents of this repository](https://github.com/tldr-pages/tldr/tree/master/pages) (there's a regularly updated archive available [here](https://github.com/tldr-pages/tldr-pages.github.io/blob/master/assets/tldr.zip)), or visiting the command pages individually on github.com — for example, here's [the page for the `tar` command](https://github.com/tldr-pages/tldr/blob/master/pages/common/tar.md).
 
 For a more convenient access, though, several dedicated **client applications** have been developed for different platforms:
 
@@ -11,7 +11,6 @@ For a more convenient access, though, several dedicated **client applications** 
 | [@hill](https://github.com/hill) | [**tldr-chrome**](https://github.com/hill/tldr-chrome) | Browser extension for Google Chrome, available at the [Chrome Web Store](https://chrome.google.com/webstore/detail/tldr-chrome/nnmlddkpgoecicoallmimonoboialpap)
 | [@duckduckgo](https://github.com/duckduckgo) | [**tldr_pages**](https://github.com/duckduckgo/zeroclickinfo-fathead/tree/master/lib/fathead/tldr_pages) | Sidebar shown on searches such as ["tldr tar"](https://duckduckgo.com/?q=tldr+tar) on the DuckDuckGo search engine
 | DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
-
 
 ## Console clients
 
@@ -57,6 +56,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [mflint / ios-tldr-viewer](https://github.com/mflint/ios-tldr-viewer) | iOS | [tldr-pages in App Store](https://itunes.apple.com/us/app/tldr-pages/id1071725095?ls=1&mt=8)
 
 ## Desktop clients
+
 | Client | Platform | Installation instructions |
 |--------|----------|---------------------------|
 | [terenceng2010/tldr-electron](https://github.com/terenceng2010/tldr-electron)| Linux, macOS, Windows| electron-packaged binaries at https://github.com/terenceng2010/tldr-electron

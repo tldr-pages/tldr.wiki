@@ -1,4 +1,4 @@
-# TLDR Pages
+# tldr pages
 
 > Simplified and community-driven man pages
 
@@ -20,7 +20,7 @@ Install the NodeJS client:
 npm install -g tldr
 ~~~
 
-You can also try [[other TLDR clients|TLDR-clients]].
+You can also try [[other tldr pages clients|tldr pages clients]].
 
 ## Contribute
 
@@ -39,7 +39,6 @@ Best practices:
 - Have a look at a few existing pages if you need any help.
 
 Check out the more detailed [Contributing Guidelines](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING.md).
-
 
 ## License
 

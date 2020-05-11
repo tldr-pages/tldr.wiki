@@ -28,6 +28,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer```
+| [ivanhercaz / extldr](https://github.com/ivanhercaz/extldr) | Elixir | Instructions on the [README](https://github.com/ivanhercaz/extldr/blob/master/README.md)
 | [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) | Elixir | binaries not yet available
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
 | [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get -u github.com/isacikgoz/tldr```

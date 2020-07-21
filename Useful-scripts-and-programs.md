@@ -20,6 +20,8 @@ A Bash shell script that finds pages that haven't been created yet can be found 
  - `history` - Searches your ~/.bash_history
  - `man` - Searches the installed man pages
 
+For `apt`-based Linux systems, [this apt repository](https://apt.starbeamrainbowlabs.com/) contains it as the `tldr-missing-pages` package.
+
 ## Translation helper: find next page to translate
 
 A Python script that finds the next page (in alphabetical order) that needs to be translated from English to the chosen target language, copies it in the correct folder and optionally opens it in the default text editor (i.e. the command `editor`). To use, simply download and run the script inside the `tldr` repository after cloning it.

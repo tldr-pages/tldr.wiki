@@ -1,4 +1,4 @@
-_tldr pages are distributed under [MIT license](https://github.com/tldr-pages/tldr/blob/master/LICENSE.md), so you are free to implement clients for any platform. There is already a long [[list of clients|tldr pages clients]]._
+_tldr pages are distributed under [MIT license](https://github.com/tldr-pages/tldr/blob/master/LICENSE.md), so you are free to implement clients for any platform. There is already a long [list of clients](https://github.com/tldr-pages/tldr#how-do-i-use-it)._
 
 ## Architecture
 

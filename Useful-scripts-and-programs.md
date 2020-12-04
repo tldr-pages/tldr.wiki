@@ -14,6 +14,21 @@ function tld {
 }
 ```
 
+## Find outdated and missing pages
+
+A website containing a table listing all tldr pages and information about their translations.
+
+* The translation for a language is completed if there's a green checkmark.
+* A yellow sign warns you about a translation which may be outdated. 
+  (We compare the number of entries in the English version of the page and the translated page.)
+* There's no translation for a given page if the cell is marked with a red cross.
+
+The table itself is updated daily by the tool [TldrProgress](https://github.com/LukWebsForge/TldrProgress). You can report issues and open pull requests at the tool's repository.
+
+Hint: Search faster for a page by using your browsers search, press Ctrl + F to open it.
+
+https://lukwebsforge.github.io/tldri18n/
+
 ## Find pages that don't exist
 A Bash shell script that finds pages that haven't been created yet can be found [here](https://gitlab.com/sbrl/bin/blob/master/tldr-missing-pages). It has 2 modes:
 

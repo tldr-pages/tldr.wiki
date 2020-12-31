@@ -32,7 +32,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [ivanhercaz / extldr](https://github.com/ivanhercaz/extldr) | Elixir | Instructions on the [README](https://github.com/ivanhercaz/extldr/blob/master/README.md)
 | [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) | Elixir | binaries not yet available
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
-| [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get -u github.com/isacikgoz/tldr```
+| [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
 | [k3mist / tldr](https://github.com/k3mist/tldr) | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
 | [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | not available yet
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py```

@@ -26,6 +26,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 |--------|------------------------|---------------------------|
 | [accatyyc / tldr-man](https://github.com/accatyyc/tldr-man) | man | not available yet
 | [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
+| [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer```
 | [ivanhercaz / extldr](https://github.com/ivanhercaz/extldr) | Elixir | Instructions on the [README](https://github.com/ivanhercaz/extldr/blob/master/README.md)
@@ -44,7 +45,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [rilut / rust-tldr](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
 | [RosalesJ / tldr-ocaml](https://github.com/RosalesJ/tldr-ocaml) | OCaml | ```opam install tldr```
 | [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```
-| [tldr-pages / tldr-cpp-client](https://github.com/tldr-pages/tldr-cpp-client) | C++ | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
+| [tldr-pages / tldr-c-client](https://github.com/tldr-pages/tldr-c-client) | C | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
 | [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr```<br/>ArchLinux: ```pacman -S tldr```
 | [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 

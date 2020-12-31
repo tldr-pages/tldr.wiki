@@ -28,7 +28,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
 | [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
-| [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer``` or ```yay -S tealdeer```
+| [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer```<br/>AUR: ```yay -S tealdeer```
 | [ivanhercaz / extldr](https://github.com/ivanhercaz/extldr) | Elixir | Instructions on the [README](https://github.com/ivanhercaz/extldr/blob/master/README.md)
 | [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) | Elixir | binaries not yet available
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
@@ -68,7 +68,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | Application | Language | Source code | Installation instructions |
 |------------ |----------|-------------|---------------------------|
 | [Alfred](https://www.alfredapp.com) | Python | [cs1707 / tldr-alfred](https://github.com/cs1707/tldr-alfred)
-| [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | open `Preferences > Download > User Contributed` and find `tldr pages` in the list
+| [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | open `Preferences > Downloads > User Contributed` and find `tldr pages` in the list
 | Emacs | Emacs Lisp | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa)
 | Slack | Rust | [tldr-slack-bot](https://github.com/ex0dus-0x/tldr-slack-bot) | Add a [bot user](https://api.slack.com/bot-users) to workspace, obtain API key, compile repository with `cargo` and execute.
 | Telegram | JavaScript | [tldr-telegram](https://github.com/fuerbringer/tldr-telegram) | Add the [bot on Telegram](https://t.me/tldr_pages_bot) or [follow the installation instructions](https://github.com/fuerbringer/tldr-telegram#installing--getting-started).

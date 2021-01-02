@@ -7,7 +7,7 @@ The following are some ideas for potential projects to submit to coding programs
 - **Potential mentors**: [@sbrl](https://github.com/sbrl)
 
 ### Implement a system for page translation
-- **Summary**: We need an efficent and streamlined way of managing translations. A potential approach using po4a has been proposed in [#2793](https://github.com/tldr-pages/tldr/pull/2793), but ideally we'd like something as frictionless as possible both for maintainers and for contributors. One possibility is integrating with a collaborative translation platform -- either open source like Weblate or TranslateWiki, or a free-for-open-source one like Crowdin or Transifex.
+- **Summary**: We need an efficient and streamlined way of managing translations. A potential approach using po4a has been proposed in [#2793](https://github.com/tldr-pages/tldr/pull/2793), but ideally we'd like something as frictionless as possible both for maintainers and for contributors. One possibility is integrating with a collaborative translation platform -- either open source like Weblate or TranslateWiki, or a free-for-open-source one like Crowdin or Transifex.
 - **Required skills**: CI / l10n / i18n
 - **Difficulty**: challenging
 - **Potential mentors**: [@mebeim](https://github.com/mebeim)?

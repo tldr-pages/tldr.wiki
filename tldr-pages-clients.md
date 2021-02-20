@@ -7,6 +7,7 @@ For a more convenient access, though, several dedicated **client applications** 
 | Author | Source code | Where to find it |
 |--------|-------------|------------------|
 | [@ostera](https://github.com/ostera) | [**tldr.jsx**](https://github.com/ostera/tldr.jsx) | Available online at [tldr.ostera.io](https://tldr.ostera.io/)
+| [@finzzz](https://git.finzzz.net/) | [**tldr.finzzz.net**](https://git.finzzz.net/tldr/) | Available online at https://tldr.finzzz.net/
 | [@TheAshwanik](https://github.com/TheAshwanik) | [**tldr-Jquery-client**](https://github.com/TheAshwanik/tldr-Jquery-client) | Available online at [blog.ashwani.co.in/tldr-Jquery-client](http://blog.ashwani.co.in/tldr-Jquery-client/)
 | [@hill](https://github.com/hill) | [**tldr-chrome**](https://github.com/hill/tldr-chrome) | Browser extension for Google Chrome, available at the [Chrome Web Store](https://chrome.google.com/webstore/detail/tldr-chrome/nnmlddkpgoecicoallmimonoboialpap)
 | [@duckduckgo](https://github.com/duckduckgo) | [**tldr_pages**](https://github.com/duckduckgo/zeroclickinfo-fathead/tree/master/lib/fathead/tldr_pages) | Sidebar shown on searches such as ["tldr tar"](https://duckduckgo.com/?q=tldr+tar) on the DuckDuckGo search engine

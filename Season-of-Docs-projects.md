@@ -6,7 +6,7 @@ The **tldr-pages** project is applying to the [Season of Docs 2021](https://deve
 ### Summary
 The main goal of this project is to modernize and properly specify a complete, extensible and unambiguous syntax for tldr-pages. It is expected that this project would build upon the work initiated in [PR #958](https://github.com/tldr-pages/tldr/issues/958).
 
-### Context / problem statement
+### Context / background information
 The [current syntax](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING.md#markdown-format) of tldr-pages entries was decided early on in the project, and all the different [clients](https://github.com/tldr-pages/tldr#clients) have been implemented based on that loose specification. Unfortunately, this results in several setbacks that have prevented the project to evolve to satisfy needs identified by the community. In particular, the current syntax:
 - is quite loose and underspecified, which ironically leads to some rigidity and lack of extensibility, because any improvement requires all the clients to be updated individually
 - is based on markdown, but not fully compliant with it; this means pages can't be properly rendered by regular markdown processors and produce semantically meaningful output

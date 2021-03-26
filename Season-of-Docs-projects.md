@@ -13,7 +13,7 @@ The [current syntax](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING
 - fails to adhere to common command line usage description patterns, e.g. the POSIX [Utility Argument Syntax](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap12.html#tag_12_01) and the specification defined by the [docopt](http://docopt.org/) project
 - has quirks such as the need for backticks around commands that make both authoring and reading the pages more cumbersome than necessary.
 
-#### Project goals
+#### Project goals / expected outcomes
 Successfully completing this project would entail fulfilling the following goals:
 - A well-defined syntax should be specified, that resolves all the issues identified so far with the current syntax, or at least reaches reasonable compromises for conflicting requirements, if there are any.
 - The authors and contributors to the major clients (node.js, python, ...) should be contacted to make sure the new syntax is supported.
@@ -42,7 +42,7 @@ Markdown formatting; basic scripting of repetitive tasks; communication with mul
 #### Summary
 tldr pages are not limited to the tools available in popular systems (either installed by default or available in the software repositories); that said, comparing completeness against well-known collections of CLI tools is a good way to ensure coverage of the needs of most users.
 
-#### Project goals
+#### Project goals / expected outcomes
 The main goal of this project is to reach full parity with various popular sets of CLI tools, and is comprised of several sub-goals:
   - Create all missing pages from the GNU Core Utilities (`coreutils`). Tracked in [#2213](https://github.com/tldr-pages/tldr/issues/2213).
   - Create all missing pages from util-linux. Tracked in [#2214](https://github.com/tldr-pages/tldr/issues/2214).

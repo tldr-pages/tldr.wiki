@@ -1,5 +1,6 @@
-The **tldr-pages** project is participating in the [Season of Docs 2019](https://developers.google.com/season-of-docs/) program. The following are some ideas for potential projects that technical writers can apply to work on. Feel free to reach out to our community chat room on [Gitter](https://gitter.im/tldr-pages/tldr) for any additional information or clarifications.
+The **tldr-pages** project is applying to the [Season of Docs 2021](https://developers.google.com/season-of-docs/) program. The following are some ideas for potential projects that technical writers can apply to work on. Feel free to reach out to our community chat room on [Gitter](https://gitter.im/tldr-pages/tldr) for any additional information or clarifications.
 
+----
 ### Project: Implement new syntax for pages
 
 #### Summary
@@ -35,6 +36,7 @@ Markdown formatting; basic scripting of repetitive tasks; communication with mul
 #### Potential mentors
 - [@mebeim](https://github.com/mebeim)
 
+----
 ### Project: Completeness — create missing pages
 
 #### Summary
@@ -60,48 +62,5 @@ Interpreting manpages; experimenting with CLI tools (possibly in multiple system
 - [@pxgamer](https://github.com/pxgamer)
 
 ---
-
-*Projects listed below are here for reference and not being considered for the 2019 Season of Docs program.*
-
----
-
-### Project: Merge the lists of clients on the wiki, the README and the website
-
-#### Summary
-There are currently three lists of clients, each maintained independently.
-We want the client lists to live at a single place, so that the lists won't get out of sync nor outdated.
-The goal is to merge the three lists without losing any relevant information, but keeping it readable.
-The final list can live at either of the three existing places, or at a new location (e.g. a new `CLIENTS.md` file).
-The existing locations should either embed or link to the unified list.<br/>
-
-Links to the existing lists:
-  - README: [tldr-pages/tldr:README.md#clients](https://github.com/tldr-pages/tldr/blob/master/README.md#clients)
-  - Wiki: [tldr-pages/tldr/wiki/TLDR-clients](https://github.com/tldr-pages/tldr/wiki/TLDR-clients)
-  - Website: https://tldr.sh/#installation
-
-#### Required skills
-Markdown formatting; collaborative development using git and GitHub.
-
-#### Potential mentors
-- [@waldyrious](https://github.com/waldyrious)
-- [@mebeim](https://github.com/mebeim)
-
-### Project: Add links to all existing pages
-
-#### Summary
-Pages now support adding a link to the tool's homepage, but many are still lacking it.
-The goal of this project is to ensure all pages have a link that people can follow to learn more about the tool and explore more comprehensive documentation.
-
-For reference, see the following PRs where multiple links have been added:
-- [#2660](https://github.com/tldr-pages/tldr/pull/2660)
-- [#2684](https://github.com/tldr-pages/tldr/pull/2684)
-
-#### Required skills
-Web research; collaborative development using git and GitHub.
-
-#### Potential mentors
-- [@sbrl](https://github.com/sbrl)
-
-----
 
 *See also the [list of projects](https://github.com/tldr-pages/tldr/wiki/Coding-projects) for the coding programs like GSoC or GCI.*

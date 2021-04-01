@@ -30,7 +30,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer```<br/>AUR: ```yay -S tealdeer```
-| [ivanhercaz / extldr](https://github.com/ivanhercaz/extldr) | Elixir | Instructions on the [README](https://github.com/ivanhercaz/extldr/blob/master/README.md)
+| [tldr-pages / extldr](https://github.com/tldr-pages/extldr) | Elixir | Instructions on the [README](https://github.com/tldr-pages/extldr/blob/master/README.md)
 | [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) | Elixir | binaries not yet available
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
 | [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
@@ -42,7 +42,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [pranavraja / tldr](https://github.com/pranavraja/tldr) | Go | ```go get github.com/pranavraja/tldr``` <br/> (or [platform binaries](https://github.com/pranavraja/tldr/releases))
 | [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | installation via script
 | [psibi / tldr-hs](https://github.com/psibi/tldr-hs) | Haskell | ```stack install tldr```
-| [raylee / tldr](https://github.com/raylee/tldr) | POSIX Shell | installation via ```curl``` or manually saving the script
+| [raylee / tldr-sh-client](https://github.com/raylee/tldr-sh-client) | POSIX Shell | installation via ```curl``` or manually saving the script
 | [rilut / rust-tldr](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
 | [RosalesJ / tldr-ocaml](https://github.com/RosalesJ/tldr-ocaml) | OCaml | ```opam install tldr```
 | [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```

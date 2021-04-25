@@ -48,6 +48,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```
 | [tldr-pages / tldr-c-client](https://github.com/tldr-pages/tldr-c-client) | C | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
 | [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr```<br/>ArchLinux: ```pacman -S tldr```
+| [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | Instructions in the [README](https://gitlab.com/ve-nt/outfieldr/-/blob/master/README.md)
 | [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 
 ## Mobile clients

@@ -50,6 +50,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr```<br/>ArchLinux: ```pacman -S tldr```
 | [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | Instructions in the [README](https://gitlab.com/ve-nt/outfieldr/-/blob/master/README.md)
 | [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
+| [HardDie / myTldr](https://github.com/HardDie/myTldr) | Go | ```go get github.com/HardDie/myTldr``` <br/> (or [platform binaries](https://github.com/HardDie/myTldr/releases))
 
 ## Mobile clients
 

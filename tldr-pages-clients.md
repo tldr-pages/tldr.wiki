@@ -25,7 +25,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|---------------------------|
-| [accatyyc / tldr-man](https://github.com/accatyyc/tldr-man) | man | not available yet
+| [accatyyc / tldr-man](https://github.com/accatyyc/tldr-man) | man | Instructions on the [README](https://github.com/joelekstrom/tldr-man/blob/master/README.md)
 | [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
 | [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```

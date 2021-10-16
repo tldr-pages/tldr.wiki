@@ -56,7 +56,8 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 
 | Client | Platform | Installation instructions |
 |--------|----------|---------------------------|
-| [hidroh / tldroid](https://github.com/hidroh/tldroid) | Android | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)
+| [Techno-Disaster / tldr man-pages](https://github.com/Techno-Disaster/tldr-flutter) | Android | tldr man-pages on  [Google Play](https://play.google.com/store/apps/details?id=wtf.technodisaster.tldr), and [F-Droid](https://f-droid.org/packages/wtf.technodisaster.tldr/)
+| [hidroh / tldroid (outdated) ](https://github.com/hidroh/tldroid) | Android | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)
 | [freesuraj / TLDR](https://github.com/freesuraj/TLDR) | iOS | [TLDR Man Page in App Store](https://appsto.re/sg/IQ0-_.i)
 | [mflint / ios-tldr-viewer](https://github.com/mflint/ios-tldr-viewer) | iOS | [tldr-pages in App Store](https://itunes.apple.com/us/app/tldr-pages/id1071725095?ls=1&mt=8)
 

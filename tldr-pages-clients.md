@@ -35,7 +35,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
 | [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
 | [k3mist / tldr](https://github.com/k3mist/tldr) | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
-| [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | not available yet
+| [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | ```devtools::install_github('kirillseva/tldrrr')```
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py```
 | [pepa65 / tldr-bash-client](https://github.com/pepa65/tldr-bash-client) | Bash | ```bpkg install pepa65/tldr```
 | [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
@@ -51,6 +51,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | Instructions in the [README](https://gitlab.com/ve-nt/outfieldr/-/blob/master/README.md)
 | [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 | [HardDie / myTldr](https://github.com/HardDie/myTldr) | Go | ```go get github.com/HardDie/myTldr``` <br/> (or [platform binaries](https://github.com/HardDie/myTldr/releases)) <br/> (supports custom pages directories)
+| [marchersimon/tldr-cpp](https://github.com/marchersimon/tldr-cpp) | C++ | ```yay -S tldr-cpp-git```
 
 ## Mobile clients
 

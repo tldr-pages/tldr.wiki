@@ -1,6 +1,6 @@
 # tldr pages
 
-> Simplified and community-driven man pages
+> Simplified and community-driven man pages.
 
 ## Usage
 

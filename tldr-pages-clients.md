@@ -52,6 +52,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 | [HardDie / myTldr](https://github.com/HardDie/myTldr) | Go | ```go get github.com/HardDie/myTldr``` <br/> (or [platform binaries](https://github.com/HardDie/myTldr/releases)) <br/> (supports custom pages directories)
 | [marchersimon/tldr-cpp](https://github.com/marchersimon/tldr-cpp) | C++ | ```yay -S tldr-cpp-git```
+| [iamgodot/py-tldr](https://github.com/iamgodot/py-tldr) | Python | ```pip install py-tldr```
 
 ## Mobile clients
 

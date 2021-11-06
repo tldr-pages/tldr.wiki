@@ -19,7 +19,7 @@ For a more convenient access, though, several dedicated **client applications** 
 
 The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the client that was originally bundled with the tldr-pages project. It has since been moved to a separate repository, but remains actively supported by the maintainers of the tldr-pages project. It is [available on NPM](https://www.npmjs.com/package/tldr) and can be installed by running `npm install -g tldr`.
 
-The Node.js client has also been packaged as a [Docker container](https://hub.docker.com/r/nutellinoit/tldr) (`alias tldr='docker run --rm -it -v ~/.tldr/:/root/.tldr/ nutellinoit/tldr'`) and as a [Snap package](https://snapcraft.io/tldr) (`sudo snap install tldr`).
+The Node.js client has also been packaged as a [Docker container](https://hub.docker.com/r/nutellinoit/tldr) (`alias tldr='docker run --rm -it -v ~/.tldr/:/root/.tldr/ nutellinoit/tldr'`).
 
 ### Other console clients
 

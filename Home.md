@@ -10,7 +10,7 @@ View the [live demo](https://tldr.ostera.io) or run the command from your termin
 tldr tar
 ~~~
 
-![tldr tar command output](https://github.com/tldr-pages/tldr/blob/master/images/screenshot.png)
+![tldr tar command output](https://raw.githubusercontent.com/tldr-pages/tldr/main/images/tldr.svg)
 
 ## Installation
 

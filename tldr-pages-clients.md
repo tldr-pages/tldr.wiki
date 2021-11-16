@@ -75,6 +75,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 
 | Application | Language | Source code | Installation instructions |
 |------------ |----------|-------------|---------------------------|
+| [Alfred](https://www.alfredapp.com) | Go | [konoui / alfred-tldr](https://github.com/konoui/alfred-tldr) | Instructions on the [README](https://github.com/konoui/alfred-tldr/blob/main/README.md)
 | [Alfred](https://www.alfredapp.com) | Python | [cs1707 / tldr-alfred](https://github.com/cs1707/tldr-alfred)
 | [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | open `Preferences > Downloads > User Contributed` and find `tldr pages` in the list
 | Emacs | Emacs Lisp | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa)

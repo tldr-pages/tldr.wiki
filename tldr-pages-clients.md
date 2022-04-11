@@ -7,7 +7,7 @@ For a more convenient access, though, several dedicated **client applications** 
 | Author | Source code | Where to find it |
 |--------|-------------|------------------|
 | [@ostera](https://github.com/ostera) | [**tldr.jsx**](https://github.com/ostera/tldr.jsx) | Available online at [tldr.ostera.io](https://tldr.ostera.io/)
-| [@finzzz](https://git.finzzz.net/) | [**tldr.finzzz.net**](https://git.finzzz.net/tldr/) | Available online at https://tldr.finzzz.net/
+| [@finzzz](https://github.com/finzzz/tldr) | [**tldr.finzzz.net**](https://git.finzzz.net/tldr/) | Available online at https://tldr.finzzz.net/
 | [@TheAshwanik](https://github.com/TheAshwanik) | [**tldr-Jquery-client**](https://github.com/TheAshwanik/tldr-Jquery-client) | Available online at [blog.ashwani.co.in/tldr-Jquery-client](http://blog.ashwani.co.in/tldr-Jquery-client/)
 | [@hill](https://github.com/hill) | [**tldr-chrome**](https://github.com/hill/tldr-chrome) | [Discontinued] Browser extension for Google Chrome
 | [@piraces](https://github.com/piraces) | [**tldr-extension-browser**](https://github.com/piraces/tldr-extension-browser) | Browser extension, published in the stores for [Google Chrome](https://chrome.google.com/webstore/detail/tldr-pages/fcccijijdgmmcjnifgdhcmepnkcdingf), [Firefox](https://addons.mozilla.org/es/firefox/addon/tldr-pages/), [Edge](https://microsoftedge.microsoft.com/addons/detail/tldr-pages/hbplonhehblpcghgkhnjepdbohbpkoak) and other Chromium based browsers

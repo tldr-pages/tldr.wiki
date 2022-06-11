@@ -52,3 +52,9 @@ Script available here: [**tldr_translate_next_page.py**](https://gist.github.com
     optional arguments:
       -h, --help       show this help message and exit
       -c, --copy-only  only copy the file, without opening it in the text editor
+
+## Page creation tool helper
+
+A simple Go program to help the creation of TLDR pages which fixes some of the syntax for you as you write the pages through an interactive creation.
+
+Installation instructions and the code can be found [here](https://github.com/CleanMachine1/tldr-page-creator) 

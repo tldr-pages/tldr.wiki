@@ -8,7 +8,7 @@ TBD
 
 Graph of star count over time (as of 2019-04-22):
 
-![Star count history](https://user-images.githubusercontent.com/478237/56530095-c2661a00-6549-11e9-8487-087c473589e6.png)
+[![Star History Chart](https://api.star-history.com/svg?repos=tldr-pages/tldr&type=Date)](https://star-history.com/#tldr-pages/tldr&Date)
 
 A couple large boosts can be identified:
 - Dec 2015 / Jan 2016

@@ -6,7 +6,7 @@ TBD
 
 # Popularity boosts
 
-Graph of star count over time (as of 2019-04-22):
+Graph of star count over time:
 
 [![Star History Chart](https://api.star-history.com/svg?repos=tldr-pages/tldr&type=Date)](https://star-history.com/#tldr-pages/tldr&Date)
 

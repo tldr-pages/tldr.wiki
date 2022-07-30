@@ -27,6 +27,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|---------------------------|
 | [accatyyc / tldr-man](https://github.com/accatyyc/tldr-man) | man | Instructions on the [README](https://github.com/joelekstrom/tldr-man/blob/master/README.md)
+| [superatomic / tldr-man-client](https://github.com/superatomic/tldr-man-client) | Python | ```pip install tldr-man```
 | [unInstance / untldr](https://github.com/unInstance/untldr) | C99 | make install
 | [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
 | [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```

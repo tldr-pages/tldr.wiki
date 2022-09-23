@@ -14,6 +14,7 @@ For a more convenient access, though, several dedicated **client applications** 
 | [@duckduckgo](https://github.com/duckduckgo) | [**tldr_pages**](https://github.com/duckduckgo/zeroclickinfo-fathead/tree/master/lib/fathead/tldr_pages) | Sidebar shown on searches such as ["tldr tar"](https://duckduckgo.com/?q=tldr+tar) on the DuckDuckGo search engine
 | DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
 | [@opoet7](https://github.com/opoet7) | [**tldr-persian**](https://github.com/opoet7/opoet7.github.io/tree/main/tldr-persian) | Available online at [https://opoet7.github.io/tldr-persian/](https://opoet7.github.io/tldr-persian/)
+| [@manualsrepo](https://github.com/manualsrepo) | (unavailable) | Available online at [https://manualsrepo.com/command](https://manualsrepo.com/command)
 ## Console clients
 
 ### The original client

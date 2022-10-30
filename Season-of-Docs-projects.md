@@ -59,7 +59,7 @@ Interpreting manpages; experimenting with CLI tools (possibly in multiple system
 
 ### Potential mentors
 - [@sbrl](https://github.com/sbrl)
-- [@pxgamer](https://github.com/pxgamer)
+- [@owenvoke](https://github.com/owenvoke)
 
 ---
 

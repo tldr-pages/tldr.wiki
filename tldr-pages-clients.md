@@ -41,7 +41,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [k3mist / tldr](https://github.com/k3mist/tldr) | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
 | [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | ```devtools::install_github('kirillseva/tldrrr')```
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py```
-| [pepa65 / tldr-bash-client](https://github.com/pepa65/tldr-bash-client) | Bash | ```L=/usr/local/bin/tldr; sudo wget -qO $L good4.eu/tldr; sudo chmod $L```
+| [pepa65 / tldr-bash-client](https://github.com/pepa65/tldr-bash-client) | Bash | ```L=/usr/local/bin/tldr; sudo wget -qO $L good4.eu/tldr; sudo chmod +x $L```
 | [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
 | [pranavraja / tldr](https://github.com/pranavraja/tldr) | Go | ```go get github.com/pranavraja/tldr``` <br/> (or [platform binaries](https://github.com/pranavraja/tldr/releases))
 | [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | [platform packages](https://github.com/principis/tldr-sharp/releases) or instructions in [README](https://github.com/principis/tldr-sharp/)

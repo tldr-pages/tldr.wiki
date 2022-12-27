@@ -57,7 +57,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [HardDie / myTldr](https://github.com/HardDie/myTldr) | Go | ```go get github.com/HardDie/myTldr``` <br/> (or [platform binaries](https://github.com/HardDie/myTldr/releases)) <br/> (supports custom pages directories)
 | [marchersimon/tldr-cpp](https://github.com/marchersimon/tldr-cpp) | C++ | ```yay -S tldr-cpp-git```
 | [iamgodot/py-tldr](https://github.com/iamgodot/py-tldr) | Python | ```pip install py-tldr```
-| [azraeljd/tldr-bash](https://github.com/azraeljd/tldr-bash) | Bash | Instructions on the [README](https://github.com/azraeljd/tldr-bash#how-to-install)
+| [azraeljd/tldr-bash](https://github.com/azraeljd/tldr-bash) (Discontinued)| Bash | Instructions on the [README](https://github.com/azraeljd/tldr-bash#how-to-install)
 | [hochata/mt](https://codeberg.org/hochata/mt) | Nim | ```nimble install mt```
 | [wlemuel / vim-tldr](https://github.com/wlemuel/vim-tldr) | vim / neovim | Instructions on the [README](https://github.com/wlemuel/vim-tldr#installation)
 

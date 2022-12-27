@@ -20,6 +20,18 @@ Install the NodeJS client:
 npm install -g tldr
 ~~~
 
+Alternatively, you can also use the [Python client](https://github.com/tldr-pages/tldr-python-client):
+
+~~~shell
+pip3 install tldr
+~~~
+
+Or Mac users can also install our [C Client](https://github.com/tldr-pages/tldr-c-client) using Homebrew:
+
+~~~shell
+brew install tldr
+~~~
+
 You can also try [[other tldr pages clients|tldr pages clients]].
 
 ## Contribute
@@ -34,11 +46,11 @@ Best practices:
 
 - Focus on up to 8 of the most common usages.
 - When in doubt, keep new command-line users in mind.
-- Introduce examples gradually, from the simplest to more complex.
+- Introduce examples gradually, from the simplest to more complex ones.
 - Don't explain general UNIX concepts.
 - Have a look at a few existing pages if you need any help.
 
-Check out the more detailed [Contributing Guidelines](https://github.com/tldr-pages/tldr/blob/master/CONTRIBUTING.md).
+Check out the more detailed [Contributing Guidelines](https://github.com/tldr-pages/tldr/blob/main/CONTRIBUTING.md).
 
 ## License
 

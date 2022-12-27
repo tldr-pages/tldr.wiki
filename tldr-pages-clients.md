@@ -35,7 +35,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer```<br/>AUR: ```yay -S tealdeer```
 | [tldr-pages / extldr](https://github.com/tldr-pages/extldr) | Elixir | Instructions on the [README](https://github.com/tldr-pages/extldr/blob/master/README.md)
-| [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) | Elixir | binaries not yet available
+| [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) (Archived)| Elixir | binaries not yet available
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
 | [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
 | [k3mist / tldr](https://github.com/k3mist/tldr) | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))

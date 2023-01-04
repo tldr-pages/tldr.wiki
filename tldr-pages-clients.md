@@ -15,6 +15,7 @@ For a more convenient access, though, several dedicated **client applications** 
 | DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
 | [@opoet7](https://github.com/opoet7) | [**tldr-persian**](https://github.com/opoet7/opoet7.github.io/tree/main/tldr-persian) | Available online at [https://opoet7.github.io/tldr-persian/](https://opoet7.github.io/tldr-persian/)
 | [@manualsrepo](https://github.com/manualsrepo) | (unavailable) | Available online at [https://manualsrepo.com/command](https://manualsrepo.com/command)
+| [@rwv](https://github.com/rwv) | [**tldr.inbrowser.app**](https://github.com/ostera/tldr.jsx) | Available online and offline (PWA) at [tldr.inbrowser.app](https://tldr.inbrowser.app/)
 ## Console clients
 
 ### The original client

@@ -6,7 +6,8 @@ For a more convenient access, though, several dedicated **client applications** 
 
 | Author | Source code | Where to find it |
 |--------|-------------|------------------|
-| [@ostera](https://github.com/ostera) | [**tldr.jsx**](https://github.com/ostera/tldr.jsx) | Available online at [tldr.ostera.io](https://tldr.ostera.io/)
+| [@rwv](https://github.com/rwv) | [**tldr.inbrowser.app**](https://github.com/InBrowserApp/tldr.inbrowser.app) | Available online and offline (PWA) at [tldr.inbrowser.app](https://tldr.inbrowser.app/)
+| [@ostera](https://github.com/ostera) | [**tldr.jsx**](https://github.com/ostera/tldr.jsx) (archived) | Available online at [tldr.ostera.io](https://tldr.ostera.io/)
 | [@finzzz](https://github.com/finzzz/tldr) | [**finzzz/tldr**](https://github.com/finzzz/tldr) | Available online at https://tldr.finzzz.net/
 | [@TheAshwanik](https://github.com/TheAshwanik) | [**tldr-Jquery-client**](https://github.com/TheAshwanik/tldr-Jquery-client) | Available online at [blog.ashwani.co.in/tldr-Jquery-client](http://blog.ashwani.co.in/tldr-Jquery-client/)
 | [@hill](https://github.com/hill) | [**tldr-chrome**](https://github.com/hill/tldr-chrome) | [Discontinued] Browser extension for Google Chrome
@@ -15,7 +16,8 @@ For a more convenient access, though, several dedicated **client applications** 
 | DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
 | [@opoet7](https://github.com/opoet7) | [**tldr-persian**](https://github.com/opoet7/opoet7.github.io/tree/main/tldr-persian) | Available online at [https://opoet7.github.io/tldr-persian/](https://opoet7.github.io/tldr-persian/)
 | [@manualsrepo](https://github.com/manualsrepo) | (unavailable) | Available online at [https://manualsrepo.com/command](https://manualsrepo.com/command)
-| [@rwv](https://github.com/rwv) | [**tldr.inbrowser.app**](https://github.com/ostera/tldr.jsx) | Available online and offline (PWA) at [tldr.inbrowser.app](https://tldr.inbrowser.app/)
+
+
 ## Console clients
 
 ### The original client

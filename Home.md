@@ -14,7 +14,7 @@ tldr tar
 
 ## Installation
 
-Install the NodeJS client:
+Install the [NodeJS](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) client:
 
 ~~~shell
 npm install -g tldr

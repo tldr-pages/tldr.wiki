@@ -65,7 +65,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [hochata/mt](https://codeberg.org/hochata/mt) | Nim | ```nimble install mt```
 | [wlemuel / vim-tldr](https://github.com/wlemuel/vim-tldr) | vim / neovim | Instructions on the [README](https://github.com/wlemuel/vim-tldr#installation)
 | [lonr / tldr-ts](https://github.com/lonr/tldr-ts) | Node.js | ```npm install -g tldr-ts```
-
+| [Yakiyo / tldart](https://github.com/Yakiyo/tldart) | Dart | ```dart pub global activate tldart```
 ## Mobile clients
 
 | Client | Platform | Installation instructions |

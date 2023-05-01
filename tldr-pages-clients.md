@@ -42,8 +42,6 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
 | [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
 | [k3mist / tldr](https://github.com/k3mist/tldr) | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
-| [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | ```devtools::install_github('kirillseva/tldrrr')```
-| [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | ```pip install tldr.py```
 | [Phuker / multi-tldr](https://github.com/Phuker/multi-tldr 'Yet another python client for tldr-pages/tldr. View tldr pages in multi repo, multi platform, any language at the same time.') | Python | ```pip install multi-tldr```
 | [pepa65 / tldr-bash-client](https://github.com/pepa65/tldr-bash-client) | Bash | ```L=/usr/local/bin/tldr; sudo wget -qO $L good4.eu/tldr; sudo chmod +x $L```
 | [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
@@ -52,11 +50,9 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [psibi / tldr-hs](https://github.com/psibi/tldr-hs) | Haskell | ```stack install tldr```
 | [raylee / tldr-sh-client](https://github.com/raylee/tldr-sh-client) | POSIX Shell | installation via ```curl``` or manually saving the script
 | [rilut / rust-tldr](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
-| [RosalesJ / tldr-ocaml](https://github.com/RosalesJ/tldr-ocaml) | OCaml | ```opam install tldr```
 | [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```
 | [tldr-pages / tldr-c-client](https://github.com/tldr-pages/tldr-c-client) | C | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
 | [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr```<br/>ArchLinux: ```pacman -S tldr```
-| [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | Instructions in the [README](https://gitlab.com/ve-nt/outfieldr/-/blob/master/README.md)
 | [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 | [HardDie / myTldr](https://github.com/HardDie/myTldr) | Go | ```go get github.com/HardDie/myTldr``` <br/> (or [platform binaries](https://github.com/HardDie/myTldr/releases)) <br/> (supports custom pages directories)
 | [marchersimon/tldr-cpp](https://github.com/marchersimon/tldr-cpp) | C++ | ```yay -S tldr-cpp-git```
@@ -87,7 +83,6 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 |------------ |----------|-------------|---------------------------|
 | [Alfred](https://www.alfredapp.com) | Go | [konoui / alfred-tldr](https://github.com/konoui/alfred-tldr) | Instructions on the [README](https://github.com/konoui/alfred-tldr/blob/main/README.md)
 | [Alfred](https://www.alfredapp.com) | Python | [cs1707 / tldr-alfred](https://github.com/cs1707/tldr-alfred)
-| [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | open `Preferences > Downloads > User Contributed` and find `tldr pages` in the list
 | Emacs | Emacs Lisp | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa)
 | Slack | Rust | [tldr-slack-bot](https://github.com/ex0dus-0x/tldr-slack-bot) (Discontinued) | Add a [bot user](https://api.slack.com/bot-users) to workspace, obtain API key, compile repository with `cargo` and execute.
 | Telegram | JavaScript | [tldr-telegram](https://github.com/fuerbringer/tldr-telegram) | Add the [bot on Telegram](https://t.me/tldr_pages_bot) or [follow the installation instructions](https://github.com/fuerbringer/tldr-telegram#installing--getting-started).
@@ -96,3 +91,15 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [Dendron](https://www.dendron.so/) | JavaScript | [kevinslin/seed-tldr](https://github.com/kevinslin/seed-tldr) | [Install](https://wiki.dendron.so/notes/678c77d9-ef2c-4537-97b5-64556d6337f1/) Dendron (VS Code extension), then follow the [Quickstart](https://wiki.dendron.so/notes/6ff8cbb6-e4b8-449b-a967-277b76e4ecef/#quickstart) to add the `dendron.tldr` vault
 | Rust/Coreutils | Rust | [uutils/coreutils](https://github.com/uutils/coreutils/) | Coreutils written in Rust documentations uses tldr for the doc. [example](https://uutils.github.io/coreutils-docs/user/utils/ls.html)
 | [Raycast](https://www.raycast.com) | TypeScript | [raycast/extensions/tldr](https://github.com/raycast/extensions/tree/main/extensions/tldr) | [Install Extension](https://www.raycast.com/pomdtr/tldr) on Raycast Store
+
+## Currently broken clients and integrations
+
+The following clients are under-maintained and were broken, [when we removed the `master` branch](https://github.com/tldr-pages/tldr/issues/9628). When these clients and integrations have been updated to work again, they can be moved back to the tables above.
+
+| Client / integration | Implementation details | Issue / pull request | Installation instructions
+|---|---|---|---
+| [RosalesJ / tldr-ocaml](https://github.com/RosalesJ/tldr-ocaml) | OCaml | https://github.com/RosalesJ/tldr-ocaml/pull/4 | ```opam install tldr```
+| [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | https://github.com/lord63/tldr.py/pull/50 | ```pip install tldr.py```
+| [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | https://gitlab.com/ve-nt/outfieldr/-/merge_requests/3 | Instructions in the [README](https://gitlab.com/ve-nt/outfieldr/-/blob/master/README.md)
+| [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | https://github.com/kirillseva/tldrrr/pull/1 | ```devtools::install_github('kirillseva/tldrrr')```
+| [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | Python | https://github.com/Moddus/tldr-python-dash-docset/pull/7 | open `Preferences > Downloads > User Contributed` and find `tldr pages` in the list

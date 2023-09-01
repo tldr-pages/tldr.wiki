@@ -42,6 +42,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
 | [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
 | [k3mist / tldr](https://github.com/k3mist/tldr) | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
+| [Yakiyo / tilde](https://github.com/Yakiyo/tilde) | Go | ```go get https://github.com/Yakiyo/tilde``` ([pre-built binaries](https://github.com/Yakiyo/tilde/releases))
 | [Phuker / multi-tldr](https://github.com/Phuker/multi-tldr 'Yet another python client for tldr-pages/tldr. View tldr pages in multi repo, multi platform, any language at the same time.') | Python | ```pip install multi-tldr```
 | [pepa65 / tldr-bash-client](https://github.com/pepa65/tldr-bash-client) | Bash | ```L=/usr/local/bin/tldr; sudo wget -qO $L good4.eu/tldr; sudo chmod +x $L```
 | [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
@@ -61,7 +62,6 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [hochata/mt](https://codeberg.org/hochata/mt) | Nim | ```nimble install mt```
 | [wlemuel / vim-tldr](https://github.com/wlemuel/vim-tldr) | vim / neovim | Instructions on the [README](https://github.com/wlemuel/vim-tldr#installation)
 | [lonr / tldr-ts](https://github.com/lonr/tldr-ts) | Node.js | ```npm install -g tldr-ts```
-| [Yakiyo / tldart](https://github.com/Yakiyo/tldart) | Dart | ```dart pub global activate tldart```
 | [acuteenvy / tlrc](https://github.com/acuteenvy/tlrc) | Rust | Instructions on the [README](https://github.com/acuteenvy/tlrc#installation)
 | [jiripospisil / drtl](https://github.com/jiripospisil/drtl) | Zig | ```paru -Sy drtl-bin```
 

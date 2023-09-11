@@ -36,7 +36,7 @@ You can also try [[other tldr pages clients|tldr pages clients]].
 
 ## Contribute
 
-Fork the project's [Github repository](https://github.com/tldr-pages/tldr).
+Fork the project's [GitHub repository](https://github.com/tldr-pages/tldr).
 
 This repository is just that: an ever-growing collection of examples for the most common UNIX / Linux / OSX / SunOS commands.
 

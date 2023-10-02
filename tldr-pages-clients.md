@@ -64,6 +64,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [lonr / tldr-ts](https://github.com/lonr/tldr-ts) | Node.js | ```npm install -g tldr-ts```
 | [acuteenvy / tlrc](https://github.com/acuteenvy/tlrc) | Rust | Instructions on the [README](https://github.com/acuteenvy/tlrc#installation)
 | [jiripospisil / drtl](https://github.com/jiripospisil/drtl) | Zig | ```paru -Sy drtl-bin```
+| [dvinciguerra/tldr-cli](https://github.com/dvinciguerra/tldr-cli) | Ruby | ```gem install tldr-cli```
 
 ## Mobile clients
 

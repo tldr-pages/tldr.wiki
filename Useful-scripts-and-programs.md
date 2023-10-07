@@ -37,6 +37,11 @@ A Bash shell script that finds pages that haven't been created yet can be found 
 
 For `apt`-based Linux systems, [this apt repository](https://apt.starbeamrainbowlabs.com/) contains it as the `tldr-missing-pages` package.
 
+A fork that extends upon this functionality can be found [here](https://gitlab.com/gutjuri/bin/-/blob/gutjuri-master-patch-37719/tldr-missing-pages). In addition to the ones listed above, it contains two other modes:
+
+ - `zhistory` - Searches your ~./zsh_history
+ - `commands` - Searches all commands that can be executed on the system
+
 ## Translation helper: find next page to translate
 
 A Python script that finds the next page (in alphabetical order) that needs to be translated from English to the chosen target language, copies it in the correct folder and optionally opens it in the default text editor (i.e. the command `editor`). To use, simply download and run the script inside the `tldr` repository after cloning it.

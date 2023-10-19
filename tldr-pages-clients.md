@@ -87,6 +87,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 |------------ |----------|-------------|---------------------------|
 | [Alfred](https://www.alfredapp.com) | Go | [konoui / alfred-tldr](https://github.com/konoui/alfred-tldr) | Instructions on the [README](https://github.com/konoui/alfred-tldr/blob/main/README.md)
 | [Alfred](https://www.alfredapp.com) | Python | [cs1707 / tldr-alfred](https://github.com/cs1707/tldr-alfred)
+| [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [cvn / tldr-python-dash-docset](https://github.com/cvn/tldr-python-dash-docset) | open `Preferences > Downloads > User Contributed` and find `tldr pages` in the list
 | Emacs | Emacs Lisp | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa)
 | Slack | Rust | [tldr-slack-bot](https://github.com/ex0dus-0x/tldr-slack-bot) (Discontinued) | Add a [bot user](https://api.slack.com/bot-users) to workspace, obtain API key, compile repository with `cargo` and execute.
 | Telegram | JavaScript | [tldr-telegram](https://github.com/fuerbringer/tldr-telegram) | Add the [bot on Telegram](https://t.me/tldr_pages_bot) or [follow the installation instructions](https://github.com/fuerbringer/tldr-telegram#installing--getting-started).
@@ -106,4 +107,3 @@ The following clients are under-maintained and were broken, [when we removed the
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | https://github.com/lord63/tldr.py/pull/50 | ```pip install tldr.py```
 | [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | https://gitlab.com/ve-nt/outfieldr/-/merge_requests/3 | Instructions in the [README](https://gitlab.com/ve-nt/outfieldr/-/blob/master/README.md)
 | [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | https://github.com/kirillseva/tldrrr/pull/1 | ```devtools::install_github('kirillseva/tldrrr')```
-| [Moddus / tldr-python-dash-docset](https://github.com/Moddus/tldr-python-dash-docset) | Python | https://github.com/Moddus/tldr-python-dash-docset/pull/7 | open `Preferences > Downloads > User Contributed` and find `tldr pages` in the list

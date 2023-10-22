@@ -22,9 +22,16 @@ For a more convenient access, though, several dedicated **client applications** 
 
 ### The original client
 
-The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the client that was originally bundled with the tldr-pages project. It has since been moved to a separate repository, but remains actively supported by the maintainers of the tldr-pages project. It is [available on NPM](https://www.npmjs.com/package/tldr) and can be installed by running `npm install -g tldr`.
+The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the client that was originally bundled with the tldr-pages project. It has since been moved to a separate repository but remains actively supported by the maintainers of the tldr-pages project. It is [available on NPM](https://www.npmjs.com/package/tldr) and can be installed by running `npm install -g tldr`.
 
-The Node.js client has also been packaged as a [Docker container](https://hub.docker.com/r/nutellinoit/tldr) (`alias tldr='docker run --rm -it -v ~/.tldr/:/root/.tldr/ nutellinoit/tldr'`).
+
+### Official console clients
+
+| Client | Implementation details | Installation instructions |
+|--------|------------------------|---------------------------|
+| [tldr-pages / tldr-c-client](https://github.com/tldr-pages/tldr-c-client) | C | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
+| [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | PyPI:```pip install tldr```<br/>ArchLinux: ```pacman -S tldr```<br/>Fedora: ```sudo dnf install tldr```<br/>Snap Store: ```snap install tldr```
+| [tldr-pages / tlrc](https://github.com/tldr-pages/tlrc) | Rust | Instructions on the [README](https://github.com/tldr-pages/tlrc#installation)
 
 ### Other console clients
 
@@ -37,7 +44,7 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer```<br/>AUR: ```yay -S tealdeer```
-| [tldr-pages / extldr](https://github.com/tldr-pages/extldr) | Elixir | Instructions on the [README](https://github.com/tldr-pages/extldr/blob/master/README.md)
+| [tldr-pages / extldr](https://github.com/tldr-pages/extldr) (Archived)| Elixir | Instructions on the [README](https://github.com/tldr-pages/extldr/blob/master/README.md)
 | [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) (Archived)| Elixir | binaries not yet available
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
 | [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
@@ -52,8 +59,6 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [raylee / tldr-sh-client](https://github.com/raylee/tldr-sh-client) | POSIX Shell | installation via ```curl``` or manually saving the script
 | [rilut / rust-tldr](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
 | [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```
-| [tldr-pages / tldr-c-client](https://github.com/tldr-pages/tldr-c-client) | C | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
-| [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | ```pip install tldr```<br/>ArchLinux: ```pacman -S tldr```
 | [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 | [HardDie / myTldr](https://github.com/HardDie/myTldr) | Go | ```go get github.com/HardDie/myTldr``` <br/> (or [platform binaries](https://github.com/HardDie/myTldr/releases)) <br/> (supports custom pages directories)
 | [marchersimon/tldr-cpp](https://github.com/marchersimon/tldr-cpp) | C++ | ```yay -S tldr-cpp-git```
@@ -62,7 +67,6 @@ The Node.js client has also been packaged as a [Docker container](https://hub.do
 | [hochata/mt](https://codeberg.org/hochata/mt) | Nim | ```nimble install mt```
 | [wlemuel / vim-tldr](https://github.com/wlemuel/vim-tldr) | vim / neovim | Instructions on the [README](https://github.com/wlemuel/vim-tldr#installation)
 | [lonr / tldr-ts](https://github.com/lonr/tldr-ts) | Node.js | ```npm install -g tldr-ts```
-| [acuteenvy / tlrc](https://github.com/acuteenvy/tlrc) | Rust | Instructions on the [README](https://github.com/acuteenvy/tlrc#installation)
 | [jiripospisil / drtl](https://github.com/jiripospisil/drtl) | Zig | ```paru -Sy drtl-bin```
 | [dvinciguerra/tldr-cli](https://github.com/dvinciguerra/tldr-cli) | Ruby | ```gem install tldr-cli```
 

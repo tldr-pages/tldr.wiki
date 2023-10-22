@@ -10,7 +10,7 @@ View the [live demo](https://tldr.inbrowser.app) or run the command from your te
 tldr tar
 ```
 
-![tldr tar command output](https://raw.githubusercontent.com/tldr-pages/tldr/main/images/tldr.svg)
+![tldr tar command output](https://raw.githubusercontent.com/tldr-pages/tldr/main/images/tldr-dark.png)
 
 ## Installation
 

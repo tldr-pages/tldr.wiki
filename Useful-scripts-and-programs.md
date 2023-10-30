@@ -63,15 +63,3 @@ Script available here: [**tldr_translate_next_page.py**](https://gist.github.com
 A simple Go program to help the creation of TLDR pages which fixes some of the syntax for you as you write the pages through an interactive creation.
 
 Installation instructions and the code can be found [here](https://github.com/CleanMachine1/tldr-page-creator) 
-
-## Report missing English pages
-
-A Bash script to report pages that are written in a language, but the English page is missing. A page is marked as missing when the filename can't be found in pages/*.
-
-The script and instructions how to use it can be found [here](https://gist.github.com/sebastiaanspeck/3ea3f21968956993a9b4d701d6284c9a)
-
-## Report missing TLDR pages
-
-A Bash script to report missing TLDR Pages. A command is marked as missing when it is mentioned in a page (`tldr {{command}}`) but the referenced command doesn't have a page.
-
-The script and instructions how to use it can be found [here](https://gist.github.com/sebastiaanspeck/afd4b1b0058b0477a747da76f5d65f64)

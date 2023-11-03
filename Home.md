@@ -14,22 +14,22 @@ tldr tar
 
 ## Installation
 
-Install the [NodeJS](https://github.com/tldr-pages/tldr-node-client) client:
+A popular and convenient way to access these pages on your computer is to install the [Node.js client](https://github.com/tldr-pages/tldr-node-client), which is supported by the tldr-pages project maintainers:
 
 ```shell
 npm install -g tldr
 ```
 
-Alternatively, you can also use the [Python client](https://github.com/tldr-pages/tldr-python-client):
+Alternatively, you can also use the official [Python client](https://github.com/tldr-pages/tldr-python-client), which can be installed via pip3.
 
 ```shell
 pip3 install tldr
 ```
 
-Or Mac users can also install our [C Client](https://github.com/tldr-pages/tldr-c-client) using Homebrew:
+Or Linux and Mac users can also install the official [Rust Client](https://github.com/tldr-pages/tlrc) using [Homebrew](https://formulae.brew.sh/formula/tlrc):
 
 ```shell
-brew install tldr
+brew install tlrc
 ```
 
 You can also try [[other tldr pages clients|tldr pages clients]].

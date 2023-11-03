@@ -20,7 +20,7 @@ A popular and convenient way to access these pages on your computer is to instal
 npm install -g tldr
 ```
 
-Alternatively, you can also use the official [Python client](https://github.com/tldr-pages/tldr-python-client), which can be installed via pip3.
+Alternatively, you can also use the official [Python client](https://github.com/tldr-pages/tldr-python-client), which can be installed via [pip3](https://pypi.org/project/tldr/).
 
 ```shell
 pip3 install tldr

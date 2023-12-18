@@ -62,4 +62,17 @@ Script available here: [**tldr_translate_next_page.py**](https://gist.github.com
 
 A simple Go program to help the creation of TLDR pages which fixes some of the syntax for you as you write the pages through an interactive creation.
 
-Installation instructions and the code can be found [here](https://github.com/CleanMachine1/tldr-page-creator) 
+Installation instructions and the code can be found [here](https://github.com/CleanMachine1/tldr-page-creator)
+
+## Detect broken "More information" links
+More information URLs can be subject to [link rot](https://en.wikipedia.org/wiki/Link_rot), so it can be important to check that all the links in all tldr pages are still valid from time to time. Given tldr-pages now hosts thousands of pages in dozens of languages, it is natural to automate this process.
+
+The following Bash one-liner will check all the links in all pages in the current directory:
+
+```bash
+find . -type f -iname '*.md' -print0 | xargs -0 cat | awk '/> More information/ { match($0, /<(.*)>/, arr); print(arr[1]); }' | sort | uniq | shuf | xargs -n1 -I{} bash -c 'url="{}"; code="$(curl --user-agent "curl; bash; xargs; tldr-pages-bad-url-checker (+https://github.com/tldr-pages/tldr; implemented by @sbrl)" -sSL -o /dev/null -w "%{http_code}" --fail -I "${url}")"; echo "${code} ${url}" >&2; if [[ "${code}" -lt 200 ]] || [[ "${code}" -ge 400 ]]; then echo "${url}"; fi' >/tmp/bad-urls.txt;
+```
+
+Ref issue #5116, where this one-liner was first drafted.
+
+Once a list of dead links is acquired, it can then be sorted through an a pull request can be opened to replace them with new links.

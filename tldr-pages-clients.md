@@ -100,6 +100,7 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | [Dendron](https://www.dendron.so/) | JavaScript | [kevinslin/seed-tldr](https://github.com/kevinslin/seed-tldr) | [Install](https://wiki.dendron.so/notes/678c77d9-ef2c-4537-97b5-64556d6337f1/) Dendron (VS Code extension), then follow the [Quickstart](https://wiki.dendron.so/notes/6ff8cbb6-e4b8-449b-a967-277b76e4ecef/#quickstart) to add the `dendron.tldr` vault
 | Rust/Coreutils | Rust | [uutils/coreutils](https://github.com/uutils/coreutils/) | Coreutils written in Rust documentations uses tldr for the doc. [example](https://uutils.github.io/coreutils-docs/user/utils/ls.html)
 | [Raycast](https://www.raycast.com) | TypeScript | [raycast/extensions/tldr](https://github.com/raycast/extensions/tree/main/extensions/tldr) | [Install Extension](https://www.raycast.com/pomdtr/tldr) on Raycast Store
+| [VS Code](https://code.visualstudio.com/) | Typescript | [felipemullen/tldr-panel](https://github.com/felipemullen/tldr-panel) | search for `tldr panel` in IDE or download from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=felipemullen.tldr-panel) |
 
 ## Currently broken clients and integrations
 

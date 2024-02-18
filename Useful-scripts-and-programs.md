@@ -42,8 +42,7 @@ A fork that extends upon this functionality can be found [here](https://gitlab.c
  - `zhistory` - Searches your ~./zsh_history
  - `commands` - Searches all commands that can be executed on the system
 
-Yet another project exists at https://gist.github.com/iTrooz/8a164ea2821fb8b1f017c207ee3627dc
-It is a python script that needs to be executed in the root of this repository once cloned. It supports bash and zsh, and will sort commands not in the tldr db to show you the ones you use the most (and so know the most) first
+Yet another project exists at https://gist.github.com/iTrooz/8a164ea2821fb8b1f017c207ee3627dc. It is a python script that needs to be executed in the root of this repository once cloned. It supports bash and zsh, and will sort commands not in the tldr db to show you the ones you use the most (and so know the most) first
 
 ## Translation helper: find next page to translate
 

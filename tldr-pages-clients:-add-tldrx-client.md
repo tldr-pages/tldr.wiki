@@ -69,6 +69,7 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | [lonr / tldr-ts](https://github.com/lonr/tldr-ts) | Node.js | ```npm install -g tldr-ts```
 | [jiripospisil / drtl](https://github.com/jiripospisil/drtl) | Zig | ```paru -Sy drtl-bin```
 | [dvinciguerra/tldr-cli](https://github.com/dvinciguerra/tldr-cli) | Ruby | ```gem install tldr-cli```
+| [tldrx / tldrx](https://github.com/tldrx/tldrx) | Rust | ```cargo install tldrx```
 
 ## Mobile clients
 

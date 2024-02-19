@@ -112,5 +112,4 @@ The following clients are under-maintained and were broken, [when we removed the
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | https://github.com/lord63/tldr.py/pull/50 | ```pip install tldr.py```
 | [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | https://gitlab.com/ve-nt/outfieldr/-/merge_requests/3 | Instructions in the [README](https://gitlab.com/ve-nt/outfieldr/-/blob/master/README.md)
 | [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | https://github.com/kirillseva/tldrrr/pull/1 | ```devtools::install_github('kirillseva/tldrrr')```
-| [karthiks-oss
- / tldr-java-client](https://github.com/karthiks-oss/tldr-java-client) | Java | None | Instructions in the [README](https://github.com/karthiks-oss/tldr-java-client) |
+| [karthiks-oss / tldr-java-client](https://github.com/karthiks-oss/tldr-java-client) | Java | None | Instructions in the [README](https://github.com/karthiks-oss/tldr-java-client) |

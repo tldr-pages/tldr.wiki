@@ -66,6 +66,7 @@ Best practices:
 Check out the more detailed [Contributing Guidelines](https://github.com/tldr-pages/tldr/blob/main/CONTRIBUTING.md).
 
 ## Tutorials to get started
+
 - Watch a [video walkthrough](https://youtu.be/pPD5BIulfdQ) on how to contribute to TLDR.
 
 ## License

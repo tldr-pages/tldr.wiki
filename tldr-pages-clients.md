@@ -43,7 +43,7 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
 | [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
-| [dbrgn / tealdeer](https://github.com/dbrgn/tealdeer) | Rust | ```cargo install tealdeer```<br/>AUR: ```yay -S tealdeer```
+| [tealdeer-rs / tealdeer](https://github.com/tealdeer-rs/tealdeer) | Rust | ```cargo install tealdeer```<br/>AUR: ```yay -S tealdeer```
 | [tldr-pages / extldr](https://github.com/tldr-pages/extldr) (Archived)| Elixir | Instructions on the [README](https://github.com/tldr-pages/extldr/blob/master/README.md)
 | [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) (Archived)| Elixir | binaries not yet available
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```

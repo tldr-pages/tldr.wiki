@@ -7,9 +7,7 @@ For a more convenient access, though, several dedicated **client applications** 
 | Author | Source code | Where to find it |
 |--------|-------------|------------------|
 | [@rwv](https://github.com/rwv) | [**tldr.inbrowser.app**](https://github.com/InBrowserApp/tldr.inbrowser.app) | Available online and offline (PWA) at [tldr.inbrowser.app](https://tldr.inbrowser.app/)
-| [@finzzz](https://github.com/finzzz/tldr) | [**finzzz/tldr**](https://github.com/finzzz/tldr) (archived) | Available online at https://tldr.finzzz.net/
 | DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
-| [@manualsrepo](https://github.com/manualsrepo) | (unavailable) | Available online at [https://manualsrepo.com/command](https://manualsrepo.com/command)
 
 
 ## Console clients
@@ -86,6 +84,8 @@ These clients have not been updated in 3 years or more so it's safe to assume th
 | [@piraces](https://github.com/piraces) | [**tldr-extension-browser**](https://github.com/piraces/tldr-extension-browser) | Browser extension, published in the stores for [Google Chrome](https://chrome.google.com/webstore/detail/tldr-pages/fcccijijdgmmcjnifgdhcmepnkcdingf), [Firefox](https://addons.mozilla.org/es/firefox/addon/tldr-pages/), [Edge](https://microsoftedge.microsoft.com/addons/detail/tldr-pages/hbplonhehblpcghgkhnjepdbohbpkoak) and other Chromium based browsers
 | [@duckduckgo](https://github.com/duckduckgo) | [**tldr_pages**](https://github.com/duckduckgo/zeroclickinfo-fathead/tree/master/lib/fathead/tldr_pages) (archived) | Sidebar shown on searches such as ["tldr tar"](https://duckduckgo.com/?q=tldr+tar) on the DuckDuckGo search engine
 | [@opoet7](https://github.com/opoet7) | [**tldr-persian**](https://github.com/opoet7/opoet7.github.io/tree/main/tldr-persian) | Available online at [https://opoet7.github.io/tldr-persian/](https://opoet7.github.io/tldr-persian/)
+| [@finzzz](https://github.com/finzzz/tldr) | [**finzzz/tldr**](https://github.com/finzzz/tldr) (archived) | Available online at https://tldr.finzzz.net/
+| [@manualsrepo](https://github.com/manualsrepo) | (unavailable) | Available online at [https://manualsrepo.com/command](https://manualsrepo.com/command)
 
 | Client | Implementation details | Installation instructions |
 |---|---|---

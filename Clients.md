@@ -102,7 +102,17 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | [Raycast](https://www.raycast.com) | TypeScript | [raycast/extensions/tldr](https://github.com/raycast/extensions/tree/main/extensions/tldr) | [Install Extension](https://www.raycast.com/pomdtr/tldr) on Raycast Store
 | [VS Code](https://code.visualstudio.com/) | Typescript | [felipemullen/tldr-panel](https://github.com/felipemullen/tldr-panel) | search for `tldr panel` in IDE or download from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=felipemullen.tldr-panel) |
 
-## Currently broken clients and integrations
+## Outdated clients
+
+### Unmaintained
+
+These clients have not been updated in 3 years or more so it's safe to assume they are abandoned.
+
+| Client / integration | Implementation details | Issue / pull request | Installation instructions
+|---|---|---|---
+
+
+### Currently broken clients and integrations
 
 The following clients are under-maintained and were broken, [when we removed the `master` branch](https://github.com/tldr-pages/tldr/issues/9628). When these clients and integrations have been updated to work again, they can be moved back to the tables above.
 

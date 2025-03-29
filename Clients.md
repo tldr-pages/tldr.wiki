@@ -62,27 +62,14 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | [freesuraj / TLDR](https://github.com/freesuraj/TLDR) | iOS | [TLDR Man Page in App Store](https://appsto.re/sg/IQ0-_.i)
 | [mflint / ios-tldr-viewer](https://github.com/mflint/ios-tldr-viewer) | iOS | [tldr-pages in App Store](https://itunes.apple.com/us/app/tldr-pages/id1071725095?ls=1&mt=8)
 
-## Desktop clients
-
-| Client | Platform | Installation instructions |
-|--------|----------|---------------------------|
-| [terenceng2010/tldr-electron](https://github.com/terenceng2010/tldr-electron)| Linux, macOS, Windows| electron-packaged binaries at https://github.com/terenceng2010/tldr-electron
-
 ## Application integration
 
 | Application | Language | Source code | Installation instructions |
 |------------ |----------|-------------|---------------------------|
 | [Alfred](https://www.alfredapp.com) | Go | [konoui / alfred-tldr](https://github.com/konoui/alfred-tldr) | Instructions on the [README](https://github.com/konoui/alfred-tldr/blob/main/README.md)
-| [Alfred](https://www.alfredapp.com) | Python | [cs1707 / tldr-alfred](https://github.com/cs1707/tldr-alfred)
-| [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [cvn / tldr-python-dash-docset](https://github.com/cvn/tldr-python-dash-docset) | open `Preferences > Downloads > User Contributed` and find `tldr pages` in the list
 | Emacs | Emacs Lisp | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa)
-| Slack | Rust | [tldr-slack-bot](https://github.com/ex0dus-0x/tldr-slack-bot) (Discontinued) | Add a [bot user](https://api.slack.com/bot-users) to workspace, obtain API key, compile repository with `cargo` and execute.
-| Telegram | JavaScript | [tldr-telegram](https://github.com/fuerbringer/tldr-telegram) | Add the [bot on Telegram](https://t.me/tldr_pages_bot) or [follow the installation instructions](https://github.com/fuerbringer/tldr-telegram#installing--getting-started).
 | Keypirinha | Python | [keypirinha-tldr](https://github.com/ronan696/keypirinha-tldr) | Follow the installation instructions on the [readme page](https://github.com/ronan696/keypirinha-tldr#install).
-| Discord | C# | [Epictek/tldr-Discord](https://github.com/Epictek/tldr-Discord) |
-| [Dendron](https://www.dendron.so/) | JavaScript | [kevinslin/seed-tldr](https://github.com/kevinslin/seed-tldr) | [Install](https://wiki.dendron.so/notes/678c77d9-ef2c-4537-97b5-64556d6337f1/) Dendron (VS Code extension), then follow the [Quickstart](https://wiki.dendron.so/notes/6ff8cbb6-e4b8-449b-a967-277b76e4ecef/#quickstart) to add the `dendron.tldr` vault
 | Rust/Coreutils | Rust | [uutils/coreutils](https://github.com/uutils/coreutils/) | Coreutils written in Rust documentations uses tldr for the doc. [example](https://uutils.github.io/coreutils-docs/user/utils/ls.html)
-| [Raycast](https://www.raycast.com) | TypeScript | [raycast/extensions/tldr](https://github.com/raycast/extensions/tree/main/extensions/tldr) | [Install Extension](https://www.raycast.com/pomdtr/tldr) on Raycast Store
 | [VS Code](https://code.visualstudio.com/) | Typescript | [felipemullen/tldr-panel](https://github.com/felipemullen/tldr-panel) | search for `tldr panel` in IDE or download from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=felipemullen.tldr-panel) |
 
 ## Outdated clients
@@ -116,6 +103,19 @@ These clients have not been updated in 3 years or more so it's safe to assume th
 | Client | Platform | Installation instructions |
 |--------|----------|---------------------------|
 | [hidroh / tldroid](https://github.com/hidroh/tldroid) | Android | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)
+
+| Client | Platform | Installation instructions |
+|--------|----------|---------------------------|
+| [terenceng2010/tldr-electron](https://github.com/terenceng2010/tldr-electron)| Linux, macOS, Windows| electron-packaged binaries at https://github.com/terenceng2010/tldr-electron
+
+| Application | Language | Source code | Installation instructions |
+|------------ |----------|-------------|---------------------------|
+| [Alfred](https://www.alfredapp.com) | Python | [cs1707 / tldr-alfred](https://github.com/cs1707/tldr-alfred)
+| [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [cvn / tldr-python-dash-docset](https://github.com/cvn/tldr-python-dash-docset) | open `Preferences > Downloads > User Contributed` and find `tldr pages` in the list
+| Telegram | JavaScript | [tldr-telegram](https://github.com/fuerbringer/tldr-telegram) | Add the [bot on Telegram](https://t.me/tldr_pages_bot) or [follow the installation instructions](https://github.com/fuerbringer/tldr-telegram#installing--getting-started).
+| Discord | C# | [Epictek/tldr-Discord](https://github.com/Epictek/tldr-Discord)
+| [Dendron](https://www.dendron.so/) | JavaScript | [kevinslin/seed-tldr](https://github.com/kevinslin/seed-tldr) | [Install](https://wiki.dendron.so/notes/678c77d9-ef2c-4537-97b5-64556d6337f1/) Dendron (VS Code extension), then follow the [Quickstart](https://wiki.dendron.so/notes/6ff8cbb6-e4b8-449b-a967-277b76e4ecef/#quickstart) to add the `dendron.tldr` vault
+| [Raycast](https://www.raycast.com) | TypeScript | [raycast/extensions/tldr](https://github.com/raycast/extensions/tree/main/extensions/tldr) | [Install Extension](https://www.raycast.com/pomdtr/tldr) on Raycast Store
 
 ### Currently broken clients and integrations
 

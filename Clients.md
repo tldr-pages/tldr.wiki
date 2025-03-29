@@ -37,7 +37,6 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|---------------------------|
-
 | [superatomic / tldr-man-client](https://github.com/superatomic/tldr-man-client) | Python | PyPI: ```pip install tldr-man```<br/>Homebrew: ```brew install superatomic/tap/tldr-man```
 | [kovmir / tinytldr](https://github.com/kovmir/tinytldr) | C99 | make install
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```

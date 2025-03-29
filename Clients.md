@@ -59,7 +59,6 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | Client | Platform | Installation instructions |
 |--------|----------|---------------------------|
 | [Techno-Disaster / tldr man-pages](https://github.com/Techno-Disaster/tldr-flutter) | Android | tldr man-pages on  [Google Play](https://play.google.com/store/apps/details?id=wtf.technodisaster.tldr), and [F-Droid](https://f-droid.org/packages/wtf.technodisaster.tldr/)
-| [hidroh / tldroid (outdated) ](https://github.com/hidroh/tldroid) | Android | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)
 | [freesuraj / TLDR](https://github.com/freesuraj/TLDR) | iOS | [TLDR Man Page in App Store](https://appsto.re/sg/IQ0-_.i)
 | [mflint / ios-tldr-viewer](https://github.com/mflint/ios-tldr-viewer) | iOS | [tldr-pages in App Store](https://itunes.apple.com/us/app/tldr-pages/id1071725095?ls=1&mt=8)
 
@@ -113,6 +112,10 @@ These clients have not been updated in 3 years or more so it's safe to assume th
 | [marchersimon/tldr-cpp](https://github.com/marchersimon/tldr-cpp) | C++ | ```yay -S tldr-cpp-git```
 | [hochata/mt](https://codeberg.org/hochata/mt) | Nim | ```nimble install mt```
 | [tldrx / tldrx](https://github.com/tldrx/tldrx) | Rust | ```cargo install tldrx```
+
+| Client | Platform | Installation instructions |
+|--------|----------|---------------------------|
+| [hidroh / tldroid](https://github.com/hidroh/tldroid) | Android | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)
 
 ### Currently broken clients and integrations
 

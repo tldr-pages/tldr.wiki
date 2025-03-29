@@ -37,15 +37,12 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|---------------------------|
-| [accatyyc / tldr-man](https://github.com/accatyyc/tldr-man) | man | Instructions on the [README](https://github.com/joelekstrom/tldr-man/blob/master/README.md)
+
 | [superatomic / tldr-man-client](https://github.com/superatomic/tldr-man-client) | Python | PyPI: ```pip install tldr-man```<br/>Homebrew: ```brew install superatomic/tap/tldr-man```
 | [kovmir / tinytldr](https://github.com/kovmir/tinytldr) | C99 | make install
-| [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
-| [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [tealdeer-rs / tealdeer](https://github.com/tealdeer-rs/tealdeer) | Rust | ```cargo install tealdeer```<br/>AUR: ```yay -S tealdeer```
 | [tldr-pages / extldr](https://github.com/tldr-pages/extldr) (Archived)| Elixir | Instructions on the [README](https://github.com/tldr-pages/extldr/blob/master/README.md)
-| [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) (Archived)| Elixir | binaries not yet available
 | [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
 | [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
 | [k3mist / tldr](https://github.com/k3mist/tldr) | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
@@ -53,22 +50,16 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | [Phuker / multi-tldr](https://github.com/Phuker/multi-tldr 'Yet another python client for tldr-pages/tldr. View tldr pages in multi repo, multi platform, any language at the same time.') | Python | ```pip install multi-tldr```
 | [pepa65 / tldr-bash-client](https://github.com/pepa65/tldr-bash-client) | Bash | ```L=/usr/local/bin/tldr; sudo wget -qO $L good4.eu/tldr; sudo chmod +x $L```
 | [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
-| [pranavraja / tldr](https://github.com/pranavraja/tldr) (Archived)| Go | ```go get github.com/pranavraja/tldr``` <br/> (or [platform binaries](https://github.com/pranavraja/tldr/releases))
 | [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | [platform packages](https://github.com/principis/tldr-sharp/releases) or instructions in [README](https://github.com/principis/tldr-sharp/)
-| [psibi / tldr-hs](https://github.com/psibi/tldr-hs) | Haskell | ```stack install tldr```
 | [raylee / tldr-sh-client](https://github.com/raylee/tldr-sh-client) | POSIX Shell | installation via ```curl``` or manually saving the script
 | [rilut / rust-tldr](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
 | [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```
-| [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
 | [HardDie / myTldr](https://github.com/HardDie/myTldr) | Go | ```go get github.com/HardDie/myTldr``` <br/> (or [platform binaries](https://github.com/HardDie/myTldr/releases)) <br/> (supports custom pages directories)
-| [marchersimon/tldr-cpp](https://github.com/marchersimon/tldr-cpp) | C++ | ```yay -S tldr-cpp-git```
 | [iamgodot/py-tldr](https://github.com/iamgodot/py-tldr) | Python | ```pip install py-tldr```
-| [hochata/mt](https://codeberg.org/hochata/mt) | Nim | ```nimble install mt```
 | [wlemuel / vim-tldr](https://github.com/wlemuel/vim-tldr) | vim / neovim | Instructions on the [README](https://github.com/wlemuel/vim-tldr#installation)
 | [lonr / tldr-ts](https://github.com/lonr/tldr-ts) | Node.js | ```npm install -g tldr-ts```
 | [jiripospisil / drtl](https://github.com/jiripospisil/drtl) | Zig | ```paru -Sy drtl-bin```
 | [dvinciguerra/tldr-cli](https://github.com/dvinciguerra/tldr-cli) | Ruby | ```gem install tldr-cli```
-| [tldrx / tldrx](https://github.com/tldrx/tldrx) | Rust | ```cargo install tldrx```
 
 ## Mobile clients
 
@@ -110,7 +101,16 @@ These clients have not been updated in 3 years or more so it's safe to assume th
 
 | Client / integration | Implementation details | Issue / pull request | Installation instructions
 |---|---|---|---
-
+| [accatyyc / tldr-man](https://github.com/accatyyc/tldr-man) | man | Instructions on the [README](https://github.com/joelekstrom/tldr-man/blob/master/README.md)
+| [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
+| [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```
+| [edgurgel / tldr_elixir_client](https://github.com/tldr-pages/tldr_elixir_client) (Archived)| Elixir | binaries not yet available
+| [pranavraja / tldr](https://github.com/pranavraja/tldr) (Archived)| Go | ```go get github.com/pranavraja/tldr``` <br/> (or [platform binaries](https://github.com/pranavraja/tldr/releases))
+| [psibi / tldr-hs](https://github.com/psibi/tldr-hs) | Haskell | ```stack install tldr```
+| [YellowApple / tldrb](https://github.com/YellowApple/tldrb) | Ruby | ```gem install tldrb```
+| [marchersimon/tldr-cpp](https://github.com/marchersimon/tldr-cpp) | C++ | ```yay -S tldr-cpp-git```
+| [hochata/mt](https://codeberg.org/hochata/mt) | Nim | ```nimble install mt```
+| [tldrx / tldrx](https://github.com/tldrx/tldrx) | Rust | ```cargo install tldrx```
 
 ### Currently broken clients and integrations
 

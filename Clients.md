@@ -99,7 +99,7 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 These clients have not been updated in 3 years or more so it's safe to assume they are abandoned.
 
 | Client | Implementation details | Installation instructions |
-|---|---|---|---
+|---|---|---
 | [accatyyc / tldr-man](https://github.com/accatyyc/tldr-man) | man | Instructions on the [README](https://github.com/joelekstrom/tldr-man/blob/master/README.md)
 | [anoopengineer / tldr](https://github.com/anoopengineer/tldr)  | Go | ```go get github.com/anoopengineer/tldr``` <br/> (or [Download binaries for Windows, MacOSX and Linux](https://github.com/anoopengineer/tldr/releases))
 | [avih / tldr-fmt](https://github.com/avih/tldr-fmt) | POSIX Shell | ```git clone https://github.com/avih/tldr-fmt```

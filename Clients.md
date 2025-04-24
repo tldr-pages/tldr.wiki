@@ -4,10 +4,12 @@ For a more convenient access, though, several dedicated **client applications** 
 
 ## Web clients
 
-| Author | Source code | Where to find it |
-|--------|-------------|------------------|
+| Author | Source code | Where to find it | Notes |
+|--------|-------------|------------------|-------|
 | [@rwv](https://github.com/rwv) | [**tldr.inbrowser.app**](https://github.com/InBrowserApp/tldr.inbrowser.app) | Available online and offline (PWA) at [tldr.inbrowser.app](https://tldr.inbrowser.app/)
 | DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
+| Linux Command Library | (unavailable) | Available online at [linuxcommandlibrary.com/commands](https://linuxcommandlibrary.com/commands)
+| CommandMasters | (unavailable) | Available online at [https://commandmasters.com/commands/](https://commandmasters.com/commands/) | Does not credit the TLDR project and uses an LLM to expand on the commands with varying levels of accuracy. 
 
 
 ## Console clients

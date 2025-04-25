@@ -8,9 +8,8 @@ For a more convenient access, though, several dedicated **client applications** 
 |--------|-------------|------------------|-------|
 | [@rwv](https://github.com/rwv) | [**tldr.inbrowser.app**](https://github.com/InBrowserApp/tldr.inbrowser.app) | Available online and offline (PWA) at [tldr.inbrowser.app](https://tldr.inbrowser.app/)
 | DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
-| Linux Command Library | (unavailable) | Available online at [linuxcommandlibrary.com/commands](https://linuxcommandlibrary.com/commands)
-| CommandMasters | (unavailable) | Available online at [https://commandmasters.com/commands/](https://commandmasters.com/commands/) | Does not credit the TLDR project and uses an LLM to expand on the commands with varying levels of accuracy. 
-
+|  |  | https://tldr.dendron.so/
+| Linux Command Library | (unavailable) | Available online at [linuxcommandlibrary.com/commands](https://linuxcommandlibrary.com/commands) | The descriptions on this site are generated with an LLM and can be incorrect. It is advised to use other sites to confirm the information.
 
 ## Console clients
 
@@ -71,6 +70,18 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | Keypirinha | Python | [keypirinha-tldr](https://github.com/ronan696/keypirinha-tldr) | Follow the installation instructions on the [readme page](https://github.com/ronan696/keypirinha-tldr#install).
 | Rust/Coreutils | Rust | [uutils/coreutils](https://github.com/uutils/coreutils/) | Coreutils written in Rust documentations uses tldr for the doc. [example](https://uutils.github.io/coreutils/docs/utils/ls.html)
 | [VS Code](https://code.visualstudio.com/) | Typescript | [felipemullen/tldr-panel](https://github.com/felipemullen/tldr-panel) | search for `tldr panel` in IDE or download from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=felipemullen.tldr-panel) |
+
+## Wall of shame
+
+These websites are using LLMs on TLDR pages without crediting the project. The explanations are often inaccurate and riddled with LLM hallucinations.
+
+| Name | Website |
+|--------|---------|
+| CommandMasters | https://commandmasters.com/
+| The Geek Diary | https://www.thegeekdiary.com/
+| Forrest | https://forrestcli.com/tools
+| Command Examples | https://commandexamples.com/
+
 
 ## Outdated clients
 

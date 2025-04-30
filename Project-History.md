@@ -6,9 +6,7 @@ TBD
 
 ## Popularity boosts
 
-Graph of star counts over time:
-
-## Star History
+**Graph of our GitHub star counts over time**:
 
 <a href="https://www.star-history.com/#tldr-pages/tldr&Date">
  <picture>

@@ -66,10 +66,13 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | Application | Language | Source code | Installation instructions |
 |------------ |----------|-------------|---------------------------|
 | [Alfred](https://www.alfredapp.com) | Go | [konoui / alfred-tldr](https://github.com/konoui/alfred-tldr) | Instructions on the [README](https://github.com/konoui/alfred-tldr/blob/main/README.md)
+| Discord | Python | [allthingslinux / tux](https://github.com/allthingslinux/tux) | Follow the [DEVELOPER.md](https://github.com/allthingslinux/tux/blob/main/DEVELOPER.md) and invoke with `$tldr command`
 | Emacs | Emacs Lisp | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa)
 | Keypirinha | Python | [keypirinha-tldr](https://github.com/ronan696/keypirinha-tldr) | Follow the installation instructions on the [readme page](https://github.com/ronan696/keypirinha-tldr#install).
 | Rust/Coreutils | Rust | [uutils/coreutils](https://github.com/uutils/coreutils/) | Coreutils written in Rust documentations uses tldr for the doc. [example](https://uutils.github.io/coreutils/docs/utils/ls.html)
-| [VS Code](https://code.visualstudio.com/) | Typescript | [felipemullen/tldr-panel](https://github.com/felipemullen/tldr-panel) | search for `tldr panel` in IDE or download from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=felipemullen.tldr-panel) |
+| [VS Code](https://code.visualstudio.com/) | Typescript | [felipemullen/tldr-panel](https://github.com/felipemullen/tldr-panel) | search for `tldr panel` in IDE or download from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=felipemullen.tldr-panel)
+
+
 
 ## Wall of shame
 

@@ -31,7 +31,7 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|---------------------------|
 | [superatomic / tldr-man-client](https://github.com/superatomic/tldr-man-client) | Python | PyPI: ```pip install tldr-man```<br/>Homebrew: ```brew install superatomic/tap/tldr-man```
-| [kovmir / tinytldr](https://github.com/kovmir/tinytldr) | C99 | make install
+| [kovmir / tinytldr](https://sr.ht/~kovmir/tinytldr/) | C99 | make install
 | [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [tealdeer-rs / tealdeer](https://github.com/tealdeer-rs/tealdeer) | Rust | ```cargo install tealdeer```<br/>AUR: ```yay -S tealdeer```
 | [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | AUR: ```yay -S outfieldr```

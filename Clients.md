@@ -33,23 +33,10 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | [tealdeer-rs / tealdeer](https://github.com/tealdeer-rs/tealdeer) | Rust | Debian: ```apt install tealdeer```<br/>Arch: ```pacman -S tealdeer``` <br/> More instructions on [tealdeer documentation](https://tealdeer-rs.github.io/tealdeer/installing.html)
 | [superatomic / tldr-man-client](https://github.com/superatomic/tldr-man-client) | Python | PyPI: ```pip install tldr-man```<br/>Homebrew: ```brew install superatomic/tap/tldr-man```
 | [kovmir / tinytldr](https://sr.ht/~kovmir/tinytldr/) | C99 | make install
-| [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | AUR: ```yay -S outfieldr```
-| [tldr-pages / extldr](https://github.com/tldr-pages/extldr) (Archived)| Elixir | Instructions on the [README](https://github.com/tldr-pages/extldr/blob/master/README.md)
-| [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
-| [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
 | [k3mist / tldr](https://github.com/k3mist/tldr) | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
-| [Yakiyo / tilde](https://github.com/Yakiyo/tilde) | Go | ```go get https://github.com/Yakiyo/tilde``` ([pre-built binaries](https://github.com/Yakiyo/tilde/releases))
-| [Phuker / multi-tldr](https://github.com/Phuker/multi-tldr 'Yet another python client for tldr-pages/tldr. View tldr pages in multi repo, multi platform, any language at the same time.') | Python | ```pip install multi-tldr```
-| [pepa65 / tldr-bash-client](https://github.com/pepa65/tldr-bash-client) | Bash | ```L=/usr/local/bin/tldr; sudo wget -qO $L good4.eu/tldr; sudo chmod +x $L```
-| [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
 | [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | [platform packages](https://github.com/principis/tldr-sharp/releases) or instructions in [README](https://github.com/principis/tldr-sharp/)
 | [raylee / tldr-sh-client](https://github.com/raylee/tldr-sh-client) | POSIX Shell | installation via ```curl``` or manually saving the script
-| [rilut / rust-tldr](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
-| [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```
-| [HardDie / myTldr](https://github.com/HardDie/myTldr) | Go | ```go get github.com/HardDie/myTldr``` <br/> (or [platform binaries](https://github.com/HardDie/myTldr/releases)) <br/> (supports custom pages directories)
-| [iamgodot/py-tldr](https://github.com/iamgodot/py-tldr) | Python | ```pip install py-tldr```
-| [wlemuel / vim-tldr](https://github.com/wlemuel/vim-tldr) | vim / neovim | Instructions on the [README](https://github.com/wlemuel/vim-tldr#installation)
 | [lonr / tldr-ts](https://github.com/lonr/tldr-ts) | Node.js | ```npm install -g tldr-ts```
 | [jiripospisil / drtl](https://github.com/jiripospisil/drtl) | Zig | ```paru -Sy drtl-bin```
 | [dvinciguerra/tldr-cli](https://github.com/dvinciguerra/tldr-cli) | Ruby | ```gem install tldr-cli```
@@ -82,7 +69,6 @@ These websites are using LLMs on TLDR pages without crediting the project. The e
 | Name | Website |
 |--------|---------|
 | CommandMasters | https://commandmasters.com/
-| The Geek Diary | https://www.thegeekdiary.com/
 | Forrest | https://forrestcli.com/tools
 | Command Examples | https://commandexamples.com/
 
@@ -95,6 +81,19 @@ These clients have not been updated in 3 years or more so it's safe to assume th
 
 | Author | Source code | Where to find it |
 |--------|-------------|------------------|
+| [wlemuel / vim-tldr](https://github.com/wlemuel/vim-tldr) | vim / neovim | Instructions on the [README](https://github.com/wlemuel/vim-tldr#installation)
+| [iamgodot/py-tldr](https://github.com/iamgodot/py-tldr) | Python | ```pip install py-tldr```
+| [HardDie / myTldr](https://github.com/HardDie/myTldr) | Go | ```go get github.com/HardDie/myTldr``` <br/> (or [platform binaries](https://github.com/HardDie/myTldr/releases)) <br/> (supports custom pages directories)
+| [skaji / perl-tldr](https://github.com/skaji/perl-tldr) | Perl | ```cpanm App::tldr```
+| [rilut / rust-tldr](https://github.com/rilut/rust-tldr) | Rust | ```cargo install tldr```
+| [porras / tlcr](https://github.com/porras/tlcr) | Crystal | ```brew install porras/tap/tlcr```
+| [pepa65 / tldr-bash-client](https://github.com/pepa65/tldr-bash-client) | Bash | ```L=/usr/local/bin/tldr; sudo wget -qO $L good4.eu/tldr; sudo chmod +x $L```
+| [Phuker / multi-tldr](https://github.com/Phuker/multi-tldr 'Yet another python client for tldr-pages/tldr. View tldr pages in multi repo, multi platform, any language at the same time.') | Python | ```pip install multi-tldr```
+| [Yakiyo / tilde](https://github.com/Yakiyo/tilde) | Go | ```go get https://github.com/Yakiyo/tilde``` ([pre-built binaries](https://github.com/Yakiyo/tilde/releases))
+| [isacikgoz / tldr](https://github.com/isacikgoz/tldr) | Go | ```go get github.com/isacikgoz/tldr/cmd/tldr```
+| [hterkelsen / tldr](https://github.com/hterkelsen/tldr) | Dart | ```pub global activate tldr```
+| [tldr-pages / extldr](https://github.com/tldr-pages/extldr) (Archived)| Elixir | Instructions on the [README](https://github.com/tldr-pages/extldr/blob/master/README.md)
+| [brainmaestro/tldr-php](https://github.com/BrainMaestro/tldr-php) | PHP | ```composer global require brainmaestro/tldr```
 | [@ostera](https://github.com/ostera) | [**tldr.jsx**](https://github.com/ostera/tldr.jsx) (archived) | Available online at [tldr.ostera.io](https://tldr.ostera.io/)
 | [@TheAshwanik](https://github.com/TheAshwanik) | [**tldr-Jquery-client**](https://github.com/TheAshwanik/tldr-Jquery-client) | Available online at [blog.ashwani.co.in/tldr-Jquery-client](http://blog.ashwani.co.in/tldr-Jquery-client/)
 | [@hill](https://github.com/hill) | [**tldr-chrome**](https://github.com/hill/tldr-chrome) | [Discontinued] Browser extension for Google Chrome

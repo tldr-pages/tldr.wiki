@@ -45,18 +45,13 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 
 | Client | Platform | Installation instructions |
 |--------|----------|---------------------------|
-| [Techno-Disaster / tldr man-pages](https://github.com/Techno-Disaster/tldr-flutter) | Android | tldr man-pages on  [Google Play](https://play.google.com/store/apps/details?id=wtf.technodisaster.tldr), and [F-Droid](https://f-droid.org/packages/wtf.technodisaster.tldr/)
 | [freesuraj / TLDR](https://github.com/freesuraj/TLDR) | iOS | [TLDR Man Page in App Store](https://appsto.re/sg/IQ0-_.i)
-| [mflint / ios-tldr-viewer](https://github.com/mflint/ios-tldr-viewer) | iOS | [tldr-pages in App Store](https://itunes.apple.com/us/app/tldr-pages/id1071725095?ls=1&mt=8)
 
 ## Application integration
 
 | Application | Language | Source code | Installation instructions |
 |------------ |----------|-------------|---------------------------|
-| [Alfred](https://www.alfredapp.com) | Go | [konoui / alfred-tldr](https://github.com/konoui/alfred-tldr) | Instructions on the [README](https://github.com/konoui/alfred-tldr/blob/main/README.md)
 | Discord | Python | [allthingslinux / tux](https://github.com/allthingslinux/tux) | Follow the [DEVELOPER.md](https://github.com/allthingslinux/tux/blob/main/DEVELOPER.md) and invoke with `$tldr command`
-| Emacs | Emacs Lisp | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa)
-| Keypirinha | Python | [keypirinha-tldr](https://github.com/ronan696/keypirinha-tldr) | Follow the installation instructions on the [readme page](https://github.com/ronan696/keypirinha-tldr#install).
 | Rust/Coreutils | Rust | [uutils/coreutils](https://github.com/uutils/coreutils/) | Coreutils written in Rust documentations uses tldr for the doc. [example](https://uutils.github.io/coreutils/docs/utils/ls.html#examples)
 | [VS Code](https://code.visualstudio.com/) | Typescript | [felipemullen/tldr-panel](https://github.com/felipemullen/tldr-panel) | search for `tldr panel` in IDE or download from [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=felipemullen.tldr-panel)
 
@@ -119,6 +114,8 @@ These clients have not been updated in 3 years or more so it's safe to assume th
 | Client | Platform | Installation instructions |
 |--------|----------|---------------------------|
 | [hidroh / tldroid](https://github.com/hidroh/tldroid) | Android | [tldroid on Google Play](https://play.google.com/store/apps/details?id=io.github.hidroh.tldroid)
+| [Techno-Disaster / tldr man-pages](https://github.com/Techno-Disaster/tldr-flutter) | Android | tldr man-pages on  [Google Play](https://play.google.com/store/apps/details?id=wtf.technodisaster.tldr), and [F-Droid](https://f-droid.org/packages/wtf.technodisaster.tldr/)
+| [mflint / ios-tldr-viewer](https://github.com/mflint/ios-tldr-viewer) | iOS | [tldr-pages in App Store](https://itunes.apple.com/us/app/tldr-pages/id1071725095?ls=1&mt=8)
 
 | Client | Platform | Installation instructions |
 |--------|----------|---------------------------|
@@ -126,6 +123,9 @@ These clients have not been updated in 3 years or more so it's safe to assume th
 
 | Application | Language | Source code | Installation instructions |
 |------------ |----------|-------------|---------------------------|
+| Keypirinha | Python | [keypirinha-tldr](https://github.com/ronan696/keypirinha-tldr) | Follow the installation instructions on the [readme page](https://github.com/ronan696/keypirinha-tldr#install).
+| Emacs | Emacs Lisp | [kuanyui / tldr.el](https://github.com/kuanyui/tldr.el) | `tldr.el` is now available on [MELPA](https://github.com/milkypostman/melpa)
+| [Alfred](https://www.alfredapp.com) | Go | [konoui / alfred-tldr](https://github.com/konoui/alfred-tldr) | Instructions on the [README](https://github.com/konoui/alfred-tldr/blob/main/README.md)
 | [Alfred](https://www.alfredapp.com) | Python | [cs1707 / tldr-alfred](https://github.com/cs1707/tldr-alfred)
 | [Dash for macOS](https://kapeli.com/dash) / [Zeal](https://zealdocs.org/) | Python | [cvn / tldr-python-dash-docset](https://github.com/cvn/tldr-python-dash-docset) | open `Preferences > Downloads > User Contributed` and find `tldr pages` in the list
 | Telegram | JavaScript | [tldr-telegram](https://github.com/fuerbringer/tldr-telegram) | Add the [bot on Telegram](https://t.me/tldr_pages_bot) or [follow the installation instructions](https://github.com/fuerbringer/tldr-telegram#installing--getting-started).

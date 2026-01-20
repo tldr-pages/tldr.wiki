@@ -34,9 +34,7 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | [superatomic / tldr-man-client](https://github.com/superatomic/tldr-man-client) | Python | PyPI: ```pip install tldr-man```<br/>Homebrew: ```brew install superatomic/tap/tldr-man```
 | [kovmir / tinytldr](https://sr.ht/~kovmir/tinytldr/) | C99 | make install
 | [ve-nt / outfieldr](https://gitlab.com/ve-nt/outfieldr) | Zig | AUR: ```yay -S outfieldr```
-| [k3mist / tldr](https://github.com/k3mist/tldr) | Go | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))
 | [principis / tldr-sharp](https://github.com/principis/tldr-sharp) | C# | [platform packages](https://github.com/principis/tldr-sharp/releases) or instructions in [README](https://github.com/principis/tldr-sharp/)
-| [raylee / tldr-sh-client](https://github.com/raylee/tldr-sh-client) | POSIX Shell | installation via ```curl``` or manually saving the script
 | [lonr / tldr-ts](https://github.com/lonr/tldr-ts) | Node.js | ```npm install -g tldr-ts```
 | [jiripospisil / drtl](https://github.com/jiripospisil/drtl) | Zig | ```paru -Sy drtl-bin```
 | [dvinciguerra/tldr-cli](https://github.com/dvinciguerra/tldr-cli) | Ruby | ```gem install tldr-cli```
@@ -143,3 +141,5 @@ The following clients are under-maintained and were broken, [when we removed the
 | [lord63 / tldr.py](https://github.com/lord63/tldr.py) | Python | https://github.com/lord63/tldr.py/pull/50 | ```pip install tldr.py```
 | [kirillseva / tldrrr](https://github.com/kirillseva/tldrrr) | R | https://github.com/kirillseva/tldrrr/pull/1 | ```devtools::install_github('kirillseva/tldrrr')```
 | [karthiks-oss / tldr-java-client](https://github.com/karthiks-oss/tldr-java-client) | Java | None | Instructions in the [README](https://github.com/karthiks-oss/tldr-java-client) |
+| [raylee / tldr-sh-client](https://github.com/raylee/tldr-sh-client) | POSIX Shell | https://github.com/raylee/tldr-sh-client/pull/54| installation via ```curl``` or manually saving the script
+| [k3mist / tldr](https://github.com/k3mist/tldr) | Go | https://github.com/k3mist/tldr/pull/2 | ```go get bitbucket.org/djr2/tldr``` <br/> (or [Downloads (OSX, Linux, Windows)](https://github.com/k3mist/tldr/tree/master/dist))

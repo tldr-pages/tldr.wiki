@@ -1,6 +1,6 @@
-The content of tldr pages is openly available under the permissive MIT License. It can be accessed directly by downloading the [contents of this repository](https://github.com/tldr-pages/tldr/archive/main.zip) (there are regularly updated archives available [here](https://github.com/tldr-pages/tldr/releases/latest)), visiting the command pages individually on github.com — for example, here's [the page for the `tar` command](https://github.com/tldr-pages/tldr/blob/main/pages/common/tar.md) — or downloading the [English PDF version](https://github.com/tldr-pages/tldr/releases/latest/download/tldr-book.pdf) (other language PDF version are [available here](https://github.com/tldr-pages/tldr/releases/latest)).
+The content of tldr pages is openly available under the permissive MIT License. It can be accessed directly by downloading the [contents of this repository](https://github.com/tldr-pages/tldr/archive/main.zip) (there are regularly updated archives available [here](https://github.com/tldr-pages/tldr/releases/latest)), visiting the command pages individually on github.com — for example, here's [the page for the `tar` command](https://github.com/tldr-pages/tldr/blob/main/pages/common/tar.md) — or downloading the [English PDF version](https://github.com/tldr-pages/tldr/releases/latest/download/tldr-book.pdf) (other language PDF versions are [available here](https://github.com/tldr-pages/tldr/releases/latest)).
 
-For a more convenient access, though, several dedicated **client applications** have been developed for different platforms:
+For a more convenient access, several dedicated **client applications** have been developed for different platforms:
 
 ## Web clients
 

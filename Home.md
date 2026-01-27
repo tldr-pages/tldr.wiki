@@ -47,6 +47,16 @@ There are also **various other clients** provided by the community,
 both for the command line and for other platforms.
 For a comprehensive list of clients, head over to our [Wiki](https://github.com/tldr-pages/tldr/wiki/Clients).
 
+### Browsing tldr pages in a terminal window
+
+An easy way to browse through all the tldr pages is by setting up an alias in your `~/.bahrc` or `~/.zshrc`. For this, `fzf` needs to be in your `PATH`.
+
+```shell
+alias tldrview='tldr --list | fzf --preview "tldr {1} --color=always" --preview-window=right,70% | xargs tldr'
+```
+
+You can then run `tldrview` to browse through the tldr pages easily.
+
 ## Contribute
 
 Fork the project's [GitHub repository](https://github.com/tldr-pages/tldr).

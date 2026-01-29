@@ -57,6 +57,8 @@ alias tldrview='tldr --list | fzf --preview "tldr {1} --color=always" --preview-
 
 You can then run `tldrview` to browse through the tldr pages easily.
 
+![tldrview screenshot](https://raw.githubusercontent.com/tldr-pages/tldr/main/images/tldrview-dark.png)
+
 ## Contribute
 
 Fork the project's [GitHub repository](https://github.com/tldr-pages/tldr).

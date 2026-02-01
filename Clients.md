@@ -23,7 +23,7 @@ The [**Node.js client**](https://github.com/tldr-pages/tldr-node-client) was the
 | Client | Implementation details | Installation instructions |
 |--------|------------------------|---------------------------|
 | [tldr-pages / tldr-c-client](https://github.com/tldr-pages/tldr-c-client) | C | Homebrew: ```brew install tldr```<br/>Macports: ```port install tldr-cpp-client```
-| [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | PyPI:```pip install tldr```<br/>ArchLinux: ```pacman -S tldr```<br/>Fedora: ```sudo dnf install tldr```<br/>Snap Store: ```snap install tldr```
+| [tldr-pages / tldr-python-client](https://github.com/tldr-pages/tldr-python-client) | Python | PyPI:```pipx install tldr```<br/>ArchLinux: ```pacman -S tldr```<br/>Fedora: ```sudo dnf install tldr```<br/>Snap Store: ```snap install tldr```
 | [tldr-pages / tlrc](https://github.com/tldr-pages/tlrc) | Rust | Instructions on the [README](https://github.com/tldr-pages/tlrc#installation)
 
 ### Other console clients

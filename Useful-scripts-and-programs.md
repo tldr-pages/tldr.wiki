@@ -28,6 +28,7 @@ The table itself is updated daily by the tool [TldrProgress](https://github.com/
 Hint: Search faster for a page by using your browsers search, press Ctrl + F to open it.
 
 https://lukwebsforge.github.io/tldri18n/
+
 https://github.com/tldr-pages/tldr-maintenance/issues/127
 
 ## Find pages that don't exist

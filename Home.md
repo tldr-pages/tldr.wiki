@@ -49,6 +49,8 @@ For a comprehensive list of clients, head over to our [Wiki](https://github.com/
 
 ### Browsing tldr pages in a terminal window
 
+#### Using `fzf` and `tldr`
+
 An easy way to browse through all the tldr pages is by setting up an alias in your `~/.bashrc` or `~/.zshrc`. For this, `fzf` needs to be in your `PATH`.
 
 ```shell
@@ -58,6 +60,15 @@ alias tldrview='tldr --list | fzf --preview "tldr {1} --color=always" --preview-
 You can then run `tldrview` to browse through the tldr pages easily.
 
 ![tldrview screenshot](https://raw.githubusercontent.com/tldr-pages/tldr/main/images/tldrview-dark.png)
+
+#### Using `tv` and `tldr`
+
+You will need to have both [tv](https://alexpasmantier.github.io/television/) and `tldr` installed.
+
+```shell
+tv update-channels    # update the community channels for television which includes tldr
+tv tldr               # view the tldr pages
+```
 
 ## Contribute
 

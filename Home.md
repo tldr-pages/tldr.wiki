@@ -41,7 +41,7 @@ Then you have direct access to simplified, easy-to-read help for commands, such 
 accessible through typing `tldr tar` instead of the standard `man tar`.
 
 If you don't want to install any software,
-check out the [PDF version](https://tldr.sh/assets/tldr-book.pdf).
+check out the [PDF version](https://github.com/tldr-pages/tldr/releases/latest/download/tldr-book.pdf).
 
 There are also **various other clients** provided by the community,
 both for the command line and for other platforms.

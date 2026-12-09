@@ -9,6 +9,7 @@ For a more convenient access, several dedicated **client applications** have bee
 | [@rwv](https://github.com/rwv) | [**tldr.inbrowser.app**](https://github.com/InBrowserApp/tldr.inbrowser.app) | Available online and offline (PWA) at [tldr.inbrowser.app](https://tldr.inbrowser.app/)
 | DistroWatch | (unavailable) | Available online at [distrowatch.com/dwres.php?resource=man-pages](https://distrowatch.com/dwres.php?resource=man-pages)
 | Linux Command Library | (unavailable) | Available online at [linuxcommandlibrary.com/commands](https://linuxcommandlibrary.com/commands) | The descriptions on this site are generated with an LLM and can be incorrect. It is advised to use other sites to confirm the information.
+| [@spikethedragon40k](https://github.com/SpikeTheDragon40k) | [**tldr-docker**](https://github.com/spikethedragon40k/tldr-docker) | Self-hosted Docker image: `docker run -d -p 8080:8080 -p 2222:2222 buck40k/tldr-docker` ([guide](https://spikethedragon40k.github.io/tldr-docker/)) | Web GUI, `curl`, `ssh` (one-shot and interactive) and JSON API from one container. Pages baked in for offline use, verified auto-updates. |
 
 ## Console clients
 
